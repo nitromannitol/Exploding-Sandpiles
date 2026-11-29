@@ -50,7 +50,7 @@ import Exploding.External.LiggettSchonmannStacey
 import Exploding.External.LiggettSchonmannStaceyBoundedDegree
 import Exploding.External.MathieuHoles
 import Exploding.External.AntalPisztora
-import LatticeProb.Prob.ZeroOne
+import LatticeProb.Prob.ErgodicTheorems.ZeroOne
 
 open Exploding LatticeProb MeasureTheory Filter
 

@@ -10,7 +10,7 @@ deprecated lemma names are replaced by their current names (`Set.mem_setOf_eq`).
 -/
 import Exploding.Rigidity.Percolation.Bootstrap.Recursion
 import Exploding.Rigidity.Percolation.SlabRectangularConnectivity
-import LatticeProb.Vendor.FormalMathPercolation.Literature.HarrisInequality
+import LatticeProb.Percolation.FormalMath.Literature.HarrisInequality
 
 /-!
 # Iterating the bootstrap

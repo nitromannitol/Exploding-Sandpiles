@@ -11,8 +11,8 @@ Copyright 2026 Anthropic, PBC; licensed under the Apache License, Version 2.0 (s
 `LatticeProb.Vendor.FormalMathPercolation.*`).
 -/
 import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.HalfSpaceBrickSeeds
-import LatticeProb.Vendor.FormalMathPercolation.Literature.SiteConnectionTools
-import LatticeProb.Vendor.FormalMathPercolation.Util.Linter
+import LatticeProb.Percolation.FormalMath.Literature.SiteConnectionTools
+import LatticeProb.Percolation.FormalMath.Util.Linter
 
 /-!
 # Symmetry between the subfacets: (7.51) and the "square-root trick" step of Lemma (7.36)

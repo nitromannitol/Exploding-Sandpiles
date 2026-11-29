@@ -239,7 +239,7 @@ Lattice-Probability has no prebuilt cache, so the first build compiles it as wel
 It is a public repository, used at a fixed commit recorded in [`lake-manifest.json`](lake-manifest.json):
 
 - Lattice-Probability: `https://github.com/nitromannitol/Lattice-Probability` at
-  `7f773dd0aa66dbe1ed1080ae0248906b9cfe5215`.
+  `4813e841be22ce80bb1ad2d24ba606a63eb98b8a`.
 
 The toolchain is Lean `v4.35.0-rc2`, with mathlib at `065356127b1dc0016f66b7283ce0ce2c4055aa55`.
 

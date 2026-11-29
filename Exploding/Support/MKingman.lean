@@ -4,7 +4,7 @@ upper bound `g n ≤ C n + K`.  The bound supplies the integrability of `g 1` th
 `LatticeProb.ae_tendsto_div` needs; ergodicity makes the limit constant.
 -/
 import Exploding.Support.GLWProof2
-import LatticeProb.Prob.Kingman
+import LatticeProb.Prob.ErgodicTheorems.Kingman
 import Mathlib.Dynamics.Ergodic.Function
 
 open Exploding LatticeProb MeasureTheory Filter ProbabilityTheory

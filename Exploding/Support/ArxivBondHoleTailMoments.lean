@@ -1,5 +1,5 @@
 import Exploding.Support.ArxivBondFiniteHoleTail
-import LatticeProb.Analysis.StretchedExponentialSummability
+import LatticeProb.Analysis.PowerAndExponentialBounds.StretchedExponentialSummability
 
 /-!
 # Polynomially weighted summability of the finite-hole tail

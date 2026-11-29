@@ -7,7 +7,7 @@ percolation probability of bond percolation at some density below one.
 import Exploding.Support.Percolation
 import Exploding.Support.RNProofGraph
 import Exploding.Support.RNProofStrassen
-import LatticeProb.Prob.Translation
+import LatticeProb.Prob.ProductMeasuresAndResampling.Translation
 import Exploding.External.MathieuHoles
 import Exploding.External.AntalPisztora
 

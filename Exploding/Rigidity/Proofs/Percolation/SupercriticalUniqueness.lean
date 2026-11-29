@@ -8,7 +8,7 @@ formal-math modules `Rigidity.Vendor.FormalMathPercolation.*` become their copie
 `LatticeProb.Percolation` of the Lattice-Probability bond model becomes `Exploding.LatticeBond`.
 -/
 import Exploding.Rigidity.Proofs.Percolation.ClusterComparison
-import LatticeProb.Vendor.FormalMathPercolation.Literature.ConnectivityProofs
+import LatticeProb.Percolation.FormalMath.Literature.ConnectivityProofs
 
 /-!
 # Existence and uniqueness of the infinite cluster

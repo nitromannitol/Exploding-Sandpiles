@@ -4,7 +4,7 @@ Stationarity, finite range of dependence and ergodicity of an i.i.d. product law
 zero-one law for translation-invariant events.
 -/
 import Exploding.Support.Hypotheses
-import LatticeProb.Prob.Translation
+import LatticeProb.Prob.ProductMeasuresAndResampling.Translation
 
 namespace Exploding
 

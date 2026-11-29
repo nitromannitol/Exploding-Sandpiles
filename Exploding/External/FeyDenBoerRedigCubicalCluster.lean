@@ -1,4 +1,4 @@
-import LatticeProb.External.FeyDenBoerRedigCubicalCluster
+import LatticeProb.Sandpile.FeyDenBoerRedigCubicalCluster
 
 /-!
 # Cited input: cubical toppling clusters (Fey-den Boer and Redig)

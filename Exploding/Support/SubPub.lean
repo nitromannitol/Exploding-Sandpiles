@@ -3,7 +3,7 @@ Support for Lemma 3.6 (`lemma:penultimate_upper_bound`) of the paper: the probab
 toy law, the macroscopic cube index, and the wave's own mass bound.
 -/
 import Exploding.Support.Vocab
-import LatticeProb.Prob.Blocks
+import LatticeProb.Prob.MomentInequalities.Blocks
 import Exploding.Support.SubPen
 import Exploding.Frozen.FiniteExploding
 import Exploding.Frozen.Renormalization

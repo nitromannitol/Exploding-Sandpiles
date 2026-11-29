@@ -7,7 +7,7 @@ probability that all cubes of the packing are bad is `(1 - q^N)^{|packing|}`,
 with `N` the number of bonds in a cube.
 -/
 import Exploding.Support.ExtAPProof3
-import LatticeProb.Prob.Blocks
+import LatticeProb.Prob.MomentInequalities.Blocks
 import Mathlib.Probability.Independence.InfinitePi
 
 open Exploding LatticeProb MeasureTheory ProbabilityTheory

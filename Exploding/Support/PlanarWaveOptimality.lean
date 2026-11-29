@@ -4,8 +4,8 @@ import Exploding.Support.SquareGreenOriginLower
 import Exploding.Support.SquareLowerBoundSharp
 import Exploding.External.FeyDenBoerRedigCubicalCluster
 import Exploding.External.FeyLevinePeresRadius
-import LatticeProb.Walk.KilledGreenPlanarLower
-import LatticeProb.Walk.KilledGreenDiagonal
+import LatticeProb.Walk.GreenAndPotential.KilledGreenPlanarLower
+import LatticeProb.Walk.GreenAndPotential.KilledGreenDiagonal
 import LatticeProb.Sandpile.RadiusConsequences
 
 /-!

@@ -9,7 +9,7 @@ are replaced by `Set.ofPred_exists`, `Set.ofPred_and` and `Set.mem_ofPred_eq`; t
 `Exploding.Support.LatticeBond.Probability`.
 -/
 import Exploding.Support.LatticeBond.Probability
-import LatticeProb.Walk.Shells
+import LatticeProb.Walk.GreenAndPotential.Shells
 
 /-!
 # Measurability of the actual infinite open component

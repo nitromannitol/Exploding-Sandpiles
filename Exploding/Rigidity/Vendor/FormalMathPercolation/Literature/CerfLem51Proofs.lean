@@ -14,9 +14,9 @@ import Mathlib.Algebra.Order.Chebyshev
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
 import Mathlib.MeasureTheory.Integral.Bochner.Basic
-import LatticeProb.Vendor.FormalMathPercolation.Literature.CerfTwoArms
-import LatticeProb.Vendor.FormalMathPercolation.Literature.SiteMonotonicity
-import LatticeProb.Vendor.FormalMathPercolation.Util.Linter
+import LatticeProb.Percolation.FormalMath.Literature.CerfTwoArms
+import LatticeProb.Percolation.FormalMath.Literature.SiteMonotonicity
+import LatticeProb.Percolation.FormalMath.Util.Linter
 
 /-!
 # Cerf 2015, Lemma 5.1 (the central inequality): proof from Proposition 4.1

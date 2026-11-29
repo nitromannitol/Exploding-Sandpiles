@@ -13,8 +13,8 @@ names (`Set.mem_setOf_eq`); a step `simp only [bernoulliMeasure_def]` is added a
 `setBernoulli_apply'`, which now leaves the Bernoulli measure folded.
 -/
 import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.HalfSpaceSlab
-import LatticeProb.Vendor.FormalMathPercolation.Literature.SiteMonotonicity
-import LatticeProb.Vendor.FormalMathPercolation.Util.Linter
+import LatticeProb.Percolation.FormalMath.Literature.SiteMonotonicity
+import LatticeProb.Percolation.FormalMath.Util.Linter
 
 /-!
 # Fine tuning of the height and the vertical-edge step: (7.43)–(7.46) of Lemma (7.36)

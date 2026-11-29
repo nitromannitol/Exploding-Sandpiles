@@ -1,5 +1,5 @@
 import Exploding.Support.Vocab
-import LatticeProb.Walk.Energy
+import LatticeProb.Walk.SimpleRandomWalkKernels.Energy
 
 /-!
 # Graph distance on the lattice is the Manhattan norm

@@ -11,7 +11,7 @@ Copyright 2026 Anthropic, PBC; licensed under the Apache License, Version 2.0 (s
 names (`Set.mem_setOf`).
 -/
 import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.CriticalContinuity
-import LatticeProb.Vendor.FormalMathPercolation.Util.Linter
+import LatticeProb.Percolation.FormalMath.Util.Linter
 
 /-!
 # Percolation in half-spaces and slabs of `ℤ³`

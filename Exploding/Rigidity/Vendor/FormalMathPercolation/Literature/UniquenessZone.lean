@@ -11,9 +11,9 @@ Copyright 2026 Anthropic, PBC; licensed under the Apache License, Version 2.0 (s
 `LatticeProb.Vendor.FormalMathPercolation.*`); deprecated lemma names are replaced by their current
 names (`Set.mem_setOf_eq`).
 -/
-import LatticeProb.Vendor.FormalMathPercolation.Literature.SharpnessDCTProofs
-import LatticeProb.Vendor.FormalMathPercolation.Literature.UniquenessInfiniteCluster
-import LatticeProb.Vendor.FormalMathPercolation.Util.Linter
+import LatticeProb.Percolation.FormalMath.Literature.SharpnessDCTProofs
+import LatticeProb.Percolation.FormalMath.Literature.UniquenessInfiniteCluster
+import LatticeProb.Percolation.FormalMath.Util.Linter
 
 /-!
 # The uniqueness zone: boundary-connected vertices of `Λ_k` are connected inside `Λ_n`, `n ≫ k`

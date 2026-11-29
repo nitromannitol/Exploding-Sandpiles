@@ -9,7 +9,7 @@ the product measure `setBer(E(ℤ^d), q)` on sets of edges.  Results proved for 
 (Kesten's theorem, the Bollobás–Riordan crossing estimate) therefore transfer.
 -/
 import Exploding.Support.Percolation
-import LatticeProb.Vendor.FormalMathPercolation
+import LatticeProb.Percolation.FormalMath
 
 open LatticeProb MeasureTheory ProbabilityTheory
 open scoped ENNReal

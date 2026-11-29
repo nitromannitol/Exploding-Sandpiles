@@ -15,7 +15,7 @@ import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.HalfSpaceBrick
 import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.SeedLemma
 import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.UniformPercolation
 import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.UniquenessZone
-import LatticeProb.Vendor.FormalMathPercolation.Util.Linter
+import LatticeProb.Percolation.FormalMath.Util.Linter
 
 /-!
 # The finite-size criterion of the Grimmett–Marstrand renormalisation, Martineau–Tassion form

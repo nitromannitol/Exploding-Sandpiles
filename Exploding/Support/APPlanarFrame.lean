@@ -13,7 +13,7 @@ planar topology is that of `LQGMetric.annRect_meet` and `LQGMetric.PercAnn.ann_e
 Lattice-Probability.
 -/
 import Exploding.Support.APCoarseGeometry
-import LatticeProb.Bonanno.LQGMetric.Perc.AnnulusMain
+import LatticeProb.LQG.Metric.Perc.AnnulusMain
 
 open LatticeProb Relation LQGMetric
 

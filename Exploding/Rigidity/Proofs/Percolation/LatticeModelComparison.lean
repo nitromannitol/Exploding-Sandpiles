@@ -10,7 +10,7 @@ bond model `LatticeProb.Prob.Percolation.Lattice*` becomes its copy
 Lattice-Probability bond model becomes `Exploding.LatticeBond`.
 -/
 import Exploding.Support.LatticeBond.UniqueClusterEvent
-import LatticeProb.Vendor.FormalMathPercolation.Literature.UniquenessInfiniteCluster
+import LatticeProb.Percolation.FormalMath.Literature.UniquenessInfiniteCluster
 
 /-!
 # Comparison of lattice bond models

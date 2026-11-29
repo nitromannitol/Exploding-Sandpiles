@@ -36,7 +36,7 @@ import Exploding.External.LiggettSchonmannStaceyBoundedDegree
 import Exploding.External.MathieuHoles
 import Exploding.External.AntalPisztora
 import Mathlib.Dynamics.Ergodic.Ergodic
-import LatticeProb.Prob.Translation
+import LatticeProb.Prob.ProductMeasuresAndResampling.Translation
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
 import Mathlib.MeasureTheory.MeasurableSpace.Constructions
 

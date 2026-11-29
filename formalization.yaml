@@ -53,7 +53,7 @@ sources:
 related_formalizations:
 - id: https://github.com/nitromannitol/Lattice-Probability
   relationship: builds-on
-  note: "Lattice-Probability, at commit 7f773dd0aa66dbe1ed1080ae0248906b9cfe5215; its bond model at commit 7512f4fbbc3e3d3ecf3e1af8a450ca7f4f082069 is copied in Exploding/Support/LatticeBond/."
+  note: "Lattice-Probability, at commit 4813e841be22ce80bb1ad2d24ba606a63eb98b8a; its bond model at commit 7512f4fbbc3e3d3ecf3e1af8a450ca7f4f082069 is copied in Exploding/Support/LatticeBond/."
 - id: https://github.com/nitromannitol/Percolation-Rigidity
   relationship: builds-on
   note: "Uniform slab connectivity above the critical probability (the slab form of the theorem of Grimmett and Marstrand) and the slab crossing estimates, copied in Exploding/Rigidity/ from commit d5b6dd0b0019636ea3c88ad0f7da087a6ac194c3, with the modules of anthropics/formal-math (commit 795efb86f191735c5481675763537cfb4ff37e55, Apache License 2.0) that it copies; see the section Copied code of README.md."

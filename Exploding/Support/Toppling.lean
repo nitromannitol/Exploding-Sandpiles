@@ -20,7 +20,7 @@ The objects defined here, with the display of the paper they transcribe:
 Integer division `/` on `ℤ` rounds towards `-∞`, so it is the floor `⌊·⌋` of
 the paper: `(-7 : ℤ) / 2 = -4`.
 -/
-import LatticeProb.Site
+import LatticeProb.Lattice.Site
 
 namespace Exploding
 

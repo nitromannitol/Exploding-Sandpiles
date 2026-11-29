@@ -16,7 +16,7 @@ import Exploding.Support.SubFodo
 import Exploding.Support.SubOdo
 import Exploding.Support.CrossingTimeAux
 import Exploding.External.Schonmann
-import LatticeProb.Prob.Blocks
+import LatticeProb.Prob.MomentInequalities.Blocks
 
 namespace Exploding
 

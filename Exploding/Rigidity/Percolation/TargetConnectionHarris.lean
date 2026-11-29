@@ -9,7 +9,7 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 (`Set.mem_setOf_eq`, `measurableSet_setOf`).
 -/
 import Exploding.Rigidity.Percolation.WellConnectedRegions
-import LatticeProb.Prob.HarrisCube
+import LatticeProb.Prob.HarrisInequality.HarrisCube
 import Exploding.Support.LatticeBond.Probability
 
 /-!

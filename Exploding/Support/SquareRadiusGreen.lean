@@ -1,7 +1,7 @@
 import Exploding.Support.LatticeSandpileBridge
 import Exploding.Support.SquareGreenOrigin
 import LatticeProb.Sandpile.RadiusConsequences
-import LatticeProb.Walk.KilledGreenDiagonal
+import LatticeProb.Walk.GreenAndPotential.KilledGreenDiagonal
 
 /-!
 # Radius and Green origin bound for the square pile

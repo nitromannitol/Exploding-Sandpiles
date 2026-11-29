@@ -8,7 +8,7 @@ been toppled at most as often as under `w`, which makes its Laplacian at most
 that of `w`, a stable configuration.
 -/
 import Exploding.External.FeyMeesterRedig
-import LatticeProb.External.FeyMeesterRedigLeastActionProved
+import LatticeProb.Sandpile.FeyMeesterRedigLeastActionProved
 
 open Exploding
 

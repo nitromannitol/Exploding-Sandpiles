@@ -11,8 +11,8 @@ Copyright 2026 Anthropic, PBC; licensed under the Apache License, Version 2.0 (s
 `LatticeProb.Vendor.FormalMathPercolation.*`).
 -/
 import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.HalfSpaceBrickUp
-import LatticeProb.Vendor.FormalMathPercolation.Literature.InequalitiesProofs
-import LatticeProb.Vendor.FormalMathPercolation.Util.Linter
+import LatticeProb.Percolation.FormalMath.Literature.InequalitiesProofs
+import LatticeProb.Percolation.FormalMath.Util.Linter
 
 /-!
 # Seeds on the top and sides of the brick: (7.39), (7.48)–(7.50) of Lemma (7.36)

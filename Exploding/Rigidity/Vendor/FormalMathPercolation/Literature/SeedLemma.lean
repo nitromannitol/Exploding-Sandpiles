@@ -11,14 +11,14 @@ Copyright 2026 Anthropic, PBC; licensed under the Apache License, Version 2.0 (s
 names (`Set.mem_setOf_eq`).
 -/
 import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.CerfLem51Proofs
-import LatticeProb.Vendor.FormalMathPercolation.Literature.ConnectivityProofs
-import LatticeProb.Vendor.FormalMathPercolation.Literature.ConstrainedClusters
-import LatticeProb.Vendor.FormalMathPercolation.Literature.FiniteEnergy
+import LatticeProb.Percolation.FormalMath.Literature.ConnectivityProofs
+import LatticeProb.Percolation.FormalMath.Literature.ConstrainedClusters
+import LatticeProb.Percolation.FormalMath.Literature.FiniteEnergy
 import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.HalfSpaceBrickSeeds
-import LatticeProb.Vendor.FormalMathPercolation.Literature.InequalitiesProofs
-import LatticeProb.Vendor.FormalMathPercolation.Literature.PlanarDuality
-import LatticeProb.Vendor.FormalMathPercolation.Literature.SiteConnectionTools
-import LatticeProb.Vendor.FormalMathPercolation.Util.Linter
+import LatticeProb.Percolation.FormalMath.Literature.InequalitiesProofs
+import LatticeProb.Percolation.FormalMath.Literature.PlanarDuality
+import LatticeProb.Percolation.FormalMath.Literature.SiteConnectionTools
+import LatticeProb.Percolation.FormalMath.Util.Linter
 
 /-!
 # Seeds on the surface of a box: Lemma (7.9) of Grimmett–Marstrand (Grimmett 1999, §7.2)

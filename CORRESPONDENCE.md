@@ -18,7 +18,7 @@ All 22 numbered results of the corrected edition and its Remark 1 have proofs in
 
 ## Cited results
 
-Nine results that the paper cites enter the formalization, and all nine are proved in this repository or Lattice-Probability. The registered Lemma 3.1 and Remark 1 retain two of them as hypotheses, which their unconditional forms discharge. The 11 registered statements that use the full Antal–Pisztora result retain it as a hypothesis, which `Exploding.External.antalPisztoraChemicalDistance_holds` discharges; their unconditional forms use the proved high-density restriction instead. This weaker input suffices because the paper applies the bound to bond percolation of density close to one (Section 2, line 350). The full supercritical statement is proved by the renormalization described below. See [`ASSUMPTIONS.md`](ASSUMPTIONS.md) and the list of unconditional forms in [`README.md`](README.md#assumed-literature-inputs).
+Nine results that the paper cites enter the formalization, and all nine are proved in this repository or Lattice-Probability. The registered Lemma 3.1 and Remark 1 retain two of them as hypotheses, which their unconditional forms discharge. The 11 registered statements that use the full Antal–Pisztora result retain it as a hypothesis, which `Exploding.External.antalPisztoraChemicalDistance_holds` discharges; their unconditional forms use the proved high-density restriction instead. This weaker input suffices because the paper applies the bound to bond percolation of density close to one (Section 2, line 350). The full supercritical statement is proved by the renormalization described below. See [`ASSUMPTIONS.md`](ASSUMPTIONS.md).
 
 | Cited result | Where the paper uses it | State here |
 |---|---|---|

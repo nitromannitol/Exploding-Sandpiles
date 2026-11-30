@@ -17,7 +17,7 @@ reached by this explosion has a limit shape.
 Every numbered result of the paper, and its Remark 1, is proved in Lean. No gaps remain, and no result
 of another work is assumed. The statements follow a corrected edition of the paper. They use one
 hypothesis, finite range of dependence, in a stronger form than printed (see
-[What is assumed](#what-is-assumed)).
+[Corrections](#corrections)).
 
 ## The paper
 
@@ -122,20 +122,6 @@ declaration that proves the result.
 | Proposition 7.4 | `Exploding.schonmann_bootstrap` | Schonmann's bound: the cube `Q_n` is internally spanned with probability at least `1 − c e^{−Cn}`. |
 | Proposition 7.5 | `Exploding.box_crossing` | Product backgrounds as in Theorem 1.4 are box-crossing for `d ≥ 2`; in dimension one, every law with `η ≥ 1` is. |
 
-## What is assumed
-
-No result of another work is assumed. The nine results that the paper cites are proved in this
-repository or in Lattice-Probability. [`ASSUMPTIONS.md`](ASSUMPTIONS.md) gives each with its source
-and its proof.
-
-One hypothesis of the paper is used in a stronger form than printed.
-
-- **Hypothesis 1 (finite range of dependence).** The published paper asks that `η(x)` and `η(y)` be
-  independent when `|x − y| > K`. The corrected edition and the Lean statements ask that the
-  families of values on two finite sets at distance more than `K` be independent. Theorem 5.1 and
-  Propositions 5.1 and 7.1 assume this form, `Exploding.FiniteRangeOfDependence`. Whether they hold
-  under the printed form is open (correction C12).
-
 ## Corrections
 
 The Lean statements follow a corrected edition of the arXiv v2 source,
@@ -148,11 +134,16 @@ C26, listed with the published text, the corrected text and the reason in its fi
 - **The random law (equation (2) of the paper).** As printed, it fixes only the law at the origin. It is read as one common law at
   every site (C01, C02). The convex domain of Theorem 1.2 is a nonempty open convex set, which its
   proof provides (C02). Theorems 1.2 and 1.3 are otherwise as published.
+- **Hypothesis 1 (finite range of dependence).** The published paper asks that `η(x)` and `η(y)` be
+  independent when `|x − y| > K`. The corrected edition and the Lean statements ask that the
+  families of values on two finite sets at distance more than `K` be independent. Theorem 5.1 and
+  Propositions 5.1 and 7.1 assume this form, `Exploding.FiniteRangeOfDependence`. Whether they hold
+  under the printed form is open (correction C12).
 - **Theorem 1.4.** As printed, it is false for product laws whose marginals differ between sites.
   The corrected statement takes one common law `ν` at every site and `d ≥ 2` (C03).
 - **Other statements.** Lemma 3.1 holds with an extra `log(n + 1)` in dimension two, and Remark 1
   shows that it is needed (C08). Section 5 assumes `d ≥ 2`, since Proposition 5.1 and Theorem 5.1
-  fail in dimension one (C11). Hypothesis 1 is strengthened (C12) and Hypothesis 4 weakened (C13).
+  fail in dimension one (C11). Hypothesis 4 is weakened (C13).
   Propositions 7.1 and 7.5 are stated for `d ≥ 2`, with their one-dimensional cases stated apart
   (C17, C23). Both one-dimensional cases are proved.
 - **Definitions and proofs.** Four changes correct definitions of Sections 2 and 7 (C04, C05, C07,
@@ -171,11 +162,6 @@ C26, listed with the published text, the corrected text and the reason in its fi
   The full supercritical bound is also proved, as
   `Exploding.External.antalPisztoraChemicalDistance_holds`, by a renormalization that departs from
   the cited proof (see [`CORRESPONDENCE.md`](CORRESPONDENCE.md)).
-- <a id="assumed-literature-inputs"></a>**First forms of the results.** [`Exploding/MainTheorems.lean`](Exploding/MainTheorems.lean) also
-  holds earlier forms of several results that take a result of another work as a hypothesis. Eleven
-  take the chemical distance bound of Antal and Pisztora, and Lemma 3.1 and Remark 1 take two radius
-  bounds. All three are proved here, and no declaration in the tables above takes them.
-  [`CORRESPONDENCE.md`](CORRESPONDENCE.md) maps the paper to the Lean names.
 - **Not formalized.** The proof outline of Section 1, the examples of Section 5.2, the qualitative
   claims of Remarks 3, 4 and 5, and the figures.
 

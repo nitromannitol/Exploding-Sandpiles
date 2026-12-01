@@ -10,14 +10,9 @@ A Lean 4 formalization of the paper
 > Annals of Applied Probability 34(1A) (2024), 714–742,
 > [doi:10.1214/23-AAP1976](https://doi.org/10.1214/23-AAP1976).
 
-The paper studies a sandpile in which almost every site starts with just too few chips to topple.
-Adding enough chips at one site makes the toppling spread forever. The paper shows that the region
-reached by this explosion has a limit shape.
-
-Every numbered result of the paper, and its Remark 1, is proved in Lean. No gaps remain, and no result
-of another work is assumed. The statements follow a corrected edition of the paper. They use one
-hypothesis, finite range of dependence, in a stronger form than printed (see
-[Corrections](#corrections)).
+Add chips at one site of a stable sandpile. In the backgrounds considered here, a large enough addition causes topplings to spread indefinitely.
+The region that has toppled by time $t$, rescaled by $t$, approaches a deterministic convex set.
+Lean proves the numbered results and Remark 1 of the corrected paper. The limit-shape proof uses the stronger finite-range-of-dependence hypothesis stated in [Corrections](#corrections).
 
 ## The paper
 

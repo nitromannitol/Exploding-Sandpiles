@@ -1,3 +1,4 @@
+import Exploding.Support.AllTopple
 import Exploding.Support.SourceCrossingTime
 import Exploding.Support.SquareGreenOriginLower
 import Exploding.Support.PenultimateCloseUnconditional
@@ -65,6 +66,8 @@ The default library build includes this module. It can also be built explicitly 
 
 -- Theorems 1.1, 1.2, 1.3 and 1.4
 #print axioms Exploding.fey_levine_peres_explosive
+#print axioms Exploding.infTopple_of_forall_topples
+#print axioms Exploding.toyLaw_ae_exists_infTopple
 #print axioms Exploding.limit_shape
 #print axioms Exploding.convergence_of_time_constant
 #print axioms Exploding.explosive

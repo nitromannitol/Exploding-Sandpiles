@@ -25,6 +25,8 @@ expected = {
     'Exploding.convergence_of_the_generalized_last_wave_unconditional',
     'Exploding.generalized_convergence_unconditional',
     'Exploding.fey_levine_peres_explosive',
+    'Exploding.infTopple_of_forall_topples',
+    'Exploding.toyLaw_ae_exists_infTopple',
     'Exploding.limit_shape',
     'Exploding.convergence_of_time_constant',
     'Exploding.explosive',

@@ -296,6 +296,7 @@ import Exploding.Support.ArxivActualBondBoxCutoffAE
 import Exploding.Support.ArxivGoodCubeBondBoxCutoff
 import Exploding.Support.ArxivP1FiniteExploding
 import Exploding.Support.ArxivCrossingTerminal
+import Exploding.Support.SourceCrossingTime
 import Exploding.Support.ArxivCrossingBound
 import Exploding.Support.AllHighGoodCubes
 import Exploding.Support.AllHighWaveTranslation

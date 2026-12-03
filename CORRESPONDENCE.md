@@ -46,6 +46,7 @@ The Lean proof (`Exploding.External.antalPisztoraChemicalDistance_holds`) follow
 | paper | Lean reading | why |
 |---|---|---|
 | every arrival time and the crossing time | valued in `ℕ∞` | `sInf ∅ = ⊤` there is the paper's `∞`; in `ℕ` it is the junk value `0` |
+| crossing time in Section 2 | `Exploding.sourceCrossingTime` | Takes the first positive all-one time when the terminal odometer on the cube is one, and infinity otherwise. It agrees almost surely with the time used in the probability estimates, simultaneously for all seeds, scales and translations. |
 | the bounds on arrival times against real quantities | conjoined with `∃ m : ℕ, T = m` | carries the finiteness the paper asserts and avoids `ENat.toNat ⊤ = 0` |
 | locally uniform convergence | written in its `ε`-form, not as a supremum | `sSup ∅ = 0` and an unbounded `sSup` is `0` in `ℝ` |
 | `prop:renormalization_properties`, clause (2) | the finiteness of the component is conjoined with the cardinality bound | `Set.ncard` of an infinite set is `0` |

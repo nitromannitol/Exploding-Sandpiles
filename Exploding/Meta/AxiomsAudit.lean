@@ -1,3 +1,4 @@
+import Exploding.Support.SourceCrossingTime
 import Exploding.Support.SquareGreenOriginLower
 import Exploding.Support.PenultimateCloseUnconditional
 import Exploding.Support.ApproximateSubadditiveUnconditional
@@ -220,3 +221,9 @@ The default library build includes this module. It can also be built explicitly 
 #print axioms Rigidity.Percolation.uniformCubeSlabConnectivity_of_criticalProbability_lt
 #print axioms Exploding.latticeBond_uniformCubeSlabConnectivity_of_criticalProbability_lt
 #print axioms Exploding.External.antalPisztoraChemicalDistance_holds
+
+#print axioms Exploding.sourceCrossingTime
+#print axioms Exploding.sourceCrossingTime_le_iff
+#print axioms Exploding.sourceCrossingTime_eq_crossingTime
+#print axioms Exploding.toyLaw_ae_sourceCrossingTime_eq_crossingTime
+#print axioms Exploding.toyLaw_ae_sourceCrossingTime_eq_crossingTime_shift

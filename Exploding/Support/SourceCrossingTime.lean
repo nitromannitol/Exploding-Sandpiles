@@ -32,8 +32,11 @@ theorem sourceCrossingTime_le_iff (η : Site d → ℤ) (k : ℕ) (i : Fin d)
         ∀ x ∈ cube d k, crossOdo η k i z n x = 1) := by
   by_cases h : ∀ x ∈ cube d k, ∃ T : ℕ, ∀ t : ℕ, T ≤ t →
       crossOdo η k i z t x = 1
-  · simp only [sourceCrossingTime, if_pos h, h, true_and, crossingTime_le_iff]
-  · simp only [sourceCrossingTime, if_neg h, h, false_and, top_le_iff, ENat.natCast_ne_top, iff_false]
+  · rw [sourceCrossingTime, ite_eq_left h, crossingTime_le_iff]
+    exact ⟨fun hw => ⟨h, hw⟩, And.right⟩
+  · rw [sourceCrossingTime, ite_eq_right h]
+    exact ⟨fun htop => (ENat.natCast_ne_top m (top_le_iff.mp htop)).elim,
+      fun hboth => (h hboth.1).elim⟩
 
 /-- Under the upper height bound the source and positive first-hit crossing times agree. -/
 theorem sourceCrossingTime_eq_crossingTime (η : Site d → ℤ)
@@ -42,7 +45,7 @@ theorem sourceCrossingTime_eq_crossingTime (η : Site d → ℤ)
     sourceCrossingTime η k i z = crossingTime η k i z := by
   by_cases h : ∀ x ∈ cube d k, ∃ T : ℕ, ∀ t : ℕ, T ≤ t →
       crossOdo η k i z t x = 1
-  · simp only [sourceCrossingTime, if_pos h]
+  · simp only [sourceCrossingTime, ite_eq_left h]
   · have hno : ¬ ∃ n : ℕ, 1 ≤ n ∧
         ∀ x ∈ cube d k, crossOdo η k i z n x = 1 :=
       fun hw => h ((crossOdo_terminal_one_iff η hη k i z).2 hw)
@@ -52,7 +55,7 @@ theorem sourceCrossingTime_eq_crossingTime (η : Site d → ℤ)
       apply le_sInf
       rintro t ⟨n, rfl, hn, hhit⟩
       exact (hno ⟨n, hn, hhit⟩).elim
-    simp only [sourceCrossingTime, if_neg h, htop]
+    simp only [sourceCrossingTime, ite_eq_right h, htop]
 
 /-- Under the toy law, the two crossing times agree simultaneously for all seeds and scales. -/
 theorem toyLaw_ae_sourceCrossingTime_eq_crossingTime (d : ℕ) (hd : 2 ≤ d)

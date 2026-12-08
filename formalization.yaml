@@ -97,7 +97,8 @@ status:
     comparator_config: "ExplodingAudit/LimitShape/comparator.json"
     unconditional_comparator_config: "ExplodingAudit/LimitShapeUnconditional/comparator.json"
     literature_dependencies:
-    - "Antal and Pisztora, Theorem 1.1 (hChem), an explicit hypothesis of the registered declaration, proved as Exploding.External.antalPisztoraChemicalDistance_holds; the unconditional declaration uses the proved high-density bound"
+    - source: "Antal and Pisztora"
+      statement: "Antal and Pisztora, Theorem 1.1 (hChem), an explicit hypothesis of the registered declaration, proved as Exploding.External.antalPisztoraChemicalDistance_holds; the unconditional declaration uses the proved high-density bound"
   - declaration: "Exploding.convergence_of_time_constant"
     unconditional_declaration: "Exploding.convergence_of_time_constant_unconditional"
     unconditional_file: "Exploding/Support/TimeConstantUnconditional.lean"
@@ -108,7 +109,8 @@ status:
     comparator_config: "none"
     unconditional_comparator_config: "ExplodingAudit/TimeConstantUnconditional/comparator.json"
     literature_dependencies:
-    - "Antal and Pisztora, Theorem 1.1 (hChem), an explicit hypothesis of the registered declaration, proved as Exploding.External.antalPisztoraChemicalDistance_holds; the unconditional declaration uses the proved high-density bound"
+    - source: "Antal and Pisztora"
+      statement: "Antal and Pisztora, Theorem 1.1 (hChem), an explicit hypothesis of the registered declaration, proved as Exploding.External.antalPisztoraChemicalDistance_holds; the unconditional declaration uses the proved high-density bound"
   - declaration: "Exploding.explosive"
     file: "Exploding/MainTheorems.lean"
     statement: "Theorem 1.4"
@@ -126,7 +128,8 @@ status:
     comparator_config: "none"
     unconditional_comparator_config: "ExplodingAudit/GeneralizedConvergenceUnconditional/comparator.json"
     literature_dependencies:
-    - "Antal and Pisztora, Theorem 1.1 (hChem), an explicit hypothesis of the registered declaration, proved as Exploding.External.antalPisztoraChemicalDistance_holds; the unconditional declaration uses the proved high-density bound"
+    - source: "Antal and Pisztora"
+      statement: "Antal and Pisztora, Theorem 1.1 (hChem), an explicit hypothesis of the registered declaration, proved as Exploding.External.antalPisztoraChemicalDistance_holds; the unconditional declaration uses the proved high-density bound"
   - declaration: "Exploding.counterexample"
     file: "Exploding/MainTheorems.lean"
     statement: "Theorem 6.1"

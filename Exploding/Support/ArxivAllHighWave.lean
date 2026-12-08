@@ -289,11 +289,11 @@ theorem arxivAllHigh_waveFront (d : ℕ) (hd : 2 ≤ d) (t : ℕ) (x : Site d) :
           · rw [abs_of_pos hdpos]
             omega
 
-private def arxivAllHigh_e1 : Site 2 := unit (0 : Fin 2)
+def arxivAllHigh_e1 : Site 2 := unit (0 : Fin 2)
 
-private def arxivAllHigh_e2 : Site 2 := fun i => if i = (0 : Fin 2) then 2 else 0
+def arxivAllHigh_e2 : Site 2 := fun i => if i = (0 : Fin 2) then 2 else 0
 
-private def arxivAllHigh_e3 : Site 2 := fun i => if i = (0 : Fin 2) then 3 else 0
+def arxivAllHigh_e3 : Site 2 := fun i => if i = (0 : Fin 2) then 3 else 0
 
 /-- Concrete checks at times zero, one, and two: the origin, its first
 neighbor, and a site at distance two have the predicted values, with an

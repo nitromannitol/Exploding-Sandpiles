@@ -77,7 +77,7 @@ def HasUniqueInfiniteOpenComponent (ω : Configuration d) : Prop :=
 abbrev componentGraph {ω : Configuration d} (C : OpenComponent ω) := C.toSimpleGraph
 
 /-- Inclusion of component neighbors into the open graph's neighbors is injective. -/
-private def componentNeighborEmbedding {ω : Configuration d} (C : OpenComponent ω) (x : C) :
+def componentNeighborEmbedding {ω : Configuration d} (C : OpenComponent ω) (x : C) :
     (componentGraph C).neighborSet x ↪ (openGraph ω).neighborSet x.val where
   toFun y := ⟨y.val.val, y.property⟩
   inj' := by

@@ -7,9 +7,13 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.Support.LatticeBond.*`); the namespace `LatticeProb.Percolation` of that model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.TriadicInfluenceProbability
-import Exploding.Rigidity.Percolation.TriadicStoppingNeighbors
-import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+module
+
+public import Exploding.Rigidity.Percolation.TriadicInfluenceProbability
+public import Exploding.Rigidity.Percolation.TriadicStoppingNeighbors
+public import Mathlib.MeasureTheory.OuterMeasure.BorelCantelli
+
+@[expose] public section
 
 /-!
 # Almost-sure coverage by stable cubes

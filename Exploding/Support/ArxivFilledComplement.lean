@@ -1,4 +1,8 @@
-import Exploding.Support.ExtMHBase
+module
+
+public import Exploding.Support.ExtMHBase
+
+@[expose] public section
 
 /-!
 # Connected filled complements

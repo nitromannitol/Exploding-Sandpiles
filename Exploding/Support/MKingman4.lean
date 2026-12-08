@@ -9,8 +9,12 @@ convergence of the induced cocycle `G k = g (r_k)` divided by `k`, together with
 Birkhoff's theorem for the cumulative return time `r_k`, gives convergence of
 `g (r_k) / r_k`.
 -/
-import Exploding.Support.MKingman3
-import Mathlib.Dynamics.Ergodic.Function
+module
+
+public import Exploding.Support.MKingman3
+public import Mathlib.Dynamics.Ergodic.Function
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter ProbabilityTheory
 

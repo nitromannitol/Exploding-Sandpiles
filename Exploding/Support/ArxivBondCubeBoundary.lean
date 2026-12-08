@@ -1,5 +1,9 @@
-import Exploding.Support.ArxivBondCubeConnected
-import Exploding.Support.ArxivBadStarCluster
+module
+
+public import Exploding.Support.ArxivBondCubeConnected
+public import Exploding.Support.ArxivBadStarCluster
+
+@[expose] public section
 
 /-!
 # Good boundaries of enlarged bad clusters

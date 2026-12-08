@@ -3,7 +3,11 @@ Proposition 5.1 of the paper (generalized last wave): the probabilistic claim `g
 the generalization of Proposition 2.2 to a finite-range dependent field of strongly box-crossing
 tiles.
 -/
-import Exploding.Support.GLWSec3AG
+module
+
+public import Exploding.Support.GLWSec3AG
+
+@[expose] public section
 
 open MeasureTheory ProbabilityTheory Exploding LatticeProb Filter
 

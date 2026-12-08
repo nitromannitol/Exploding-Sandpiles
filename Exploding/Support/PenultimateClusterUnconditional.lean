@@ -1,4 +1,8 @@
-import Exploding.Support.FiniteExplodingAllSitesUnconditional
+module
+
+public import Exploding.Support.FiniteExplodingAllSitesUnconditional
+
+@[expose] public section
 
 /-!
 # Polylogarithmic bounds on penultimate clusters

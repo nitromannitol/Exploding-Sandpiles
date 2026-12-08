@@ -1,4 +1,8 @@
-import Exploding.Support.ArxivBondConfinedSurgery
+module
+
+public import Exploding.Support.ArxivBondConfinedSurgery
+
+@[expose] public section
 
 /-!
 # Confined open walks from restricted reachability

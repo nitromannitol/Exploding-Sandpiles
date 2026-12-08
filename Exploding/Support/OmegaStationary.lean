@@ -7,7 +7,11 @@ It defines the translation action `T_y` on `Ω` by the coordinates `z ↦ ω(y +
 image-stationarity formula of the source, and its transfer to the ambient pushforward
 `Q.map Subtype.val` of a law `Q` on `Ω`.
 -/
-import Exploding.Support.Hypotheses
+module
+
+public import Exploding.Support.Hypotheses
+
+@[expose] public section
 
 namespace Exploding
 namespace OmegaStationary

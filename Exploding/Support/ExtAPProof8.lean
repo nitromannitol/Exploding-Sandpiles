@@ -7,7 +7,11 @@ determined by its star-step direction sequence, of which there are at most
 feeds `xap6_biUnion_bad_prob_le` for the finite-cluster case of the Peierls
 estimate.
 -/
-import Exploding.Support.ExtAPProof7
+module
+
+public import Exploding.Support.ExtAPProof7
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory
 open scoped Classical

@@ -1,5 +1,9 @@
-import Exploding.MainTheorems
-import Exploding.External.FeyDenBoerRedigCubicalClusterProved
+module
+
+public import Exploding.MainTheorems
+public import Exploding.External.FeyDenBoerRedigCubicalClusterProved
+
+@[expose] public section
 
 /-!
 # Main results with the result of Fey, den Boer and Redig proved

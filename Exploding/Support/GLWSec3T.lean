@@ -7,7 +7,11 @@ at least `∑ k (r + 2)` and is entirely lit at time `t + (p+1)^d` (Hypothesis 3
 `(log n')^{5/2}` macroscopic sites inside that side meets `C_∞`, and the line of the tile in the lit
 rectangle lights the tile `∏ k` steps later (Hypothesis 4).
 -/
-import Exploding.Support.GLWSec3S
+module
+
+public import Exploding.Support.GLWSec3S
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 

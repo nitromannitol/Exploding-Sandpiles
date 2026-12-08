@@ -3,7 +3,11 @@ Lemma 3.3 of the paper: the last wave exceeds the penultimate wave by at most on
 every time, and the last wave is at most one outside the interior of the penultimate
 cluster.
 -/
-import Exploding.Support.LastWaveBoundComplete
+module
+
+public import Exploding.Support.LastWaveBoundComplete
+
+@[expose] public section
 
 open Exploding LatticeProb
 

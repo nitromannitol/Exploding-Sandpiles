@@ -1,6 +1,10 @@
-import Exploding.Support.Percolation
-import Mathlib.Combinatorics.SimpleGraph.Metric
-import Mathlib.Combinatorics.SimpleGraph.Paths
+module
+
+public import Exploding.Support.Percolation
+public import Mathlib.Combinatorics.SimpleGraph.Metric
+public import Mathlib.Combinatorics.SimpleGraph.Paths
+
+@[expose] public section
 
 /-!
 # Chemical distance in a finite region

@@ -5,7 +5,11 @@ boundary would make the outer boundary finite, and an infinite connected set wit
 outer boundary is separated from the rest by finitely many sites, which is impossible in
 `ℤ^d` for `d ≥ 2` because the complement of a box is connected.
 -/
-import Exploding.Support.ExtMHProof12
+module
+
+public import Exploding.Support.ExtMHProof12
+
+@[expose] public section
 
 namespace Exploding
 

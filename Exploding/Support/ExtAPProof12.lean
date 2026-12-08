@@ -1,5 +1,9 @@
-import Exploding.Support.ExtAPProof11
-import Exploding.External.AntalPisztora
+module
+
+public import Exploding.Support.ExtAPProof11
+public import Exploding.External.AntalPisztora
+
+@[expose] public section
 
 /-!
 # Chemical-distance bounds and the supercritical reduction

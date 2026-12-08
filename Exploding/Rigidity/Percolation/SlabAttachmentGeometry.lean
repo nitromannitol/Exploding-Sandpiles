@@ -8,10 +8,14 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Percolation.SlabAttachment
-import Exploding.Rigidity.Percolation.SlabCrossings
-import Exploding.Rigidity.Percolation.CoalescenceCover
-import Exploding.Rigidity.Percolation.TargetConnectionHarris
+module
+
+public import Exploding.Rigidity.Percolation.SlabAttachment
+public import Exploding.Rigidity.Percolation.SlabCrossings
+public import Exploding.Rigidity.Percolation.CoalescenceCover
+public import Exploding.Rigidity.Percolation.TargetConnectionHarris
+
+@[expose] public section
 
 /-!
 # Gluing paths across slab boundaries

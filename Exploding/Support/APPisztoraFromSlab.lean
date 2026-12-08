@@ -15,9 +15,13 @@ probability, the slab form of the theorem of Grimmett and Marstrand, gives
 `PisztoraBoxEstimate d` (`pisztoraBoxEstimate_of_slabConnectivity`), and with the planar case
 the full Antal–Pisztora statement (`antalPisztoraChemicalDistance_of_slabConnectivity`).
 -/
-import Exploding.Rigidity.Percolation.SlabRadiusCrossing
-import Exploding.Support.APSlabConnectivity
-import Exploding.Support.APBoxChemical
+module
+
+public import Exploding.Rigidity.Percolation.SlabRadiusCrossing
+public import Exploding.Support.APSlabConnectivity
+public import Exploding.Support.APBoxChemical
+
+@[expose] public section
 
 open LatticeProb MeasureTheory Filter Topology
 open scoped ENNReal

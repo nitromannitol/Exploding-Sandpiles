@@ -7,7 +7,11 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.setOf_false`).
 -/
-import Exploding.Rigidity.Percolation.TriadicBoundary
+module
+
+public import Exploding.Rigidity.Percolation.TriadicBoundary
+
+@[expose] public section
 
 /-!
 # Empty interiors of triadic cubes

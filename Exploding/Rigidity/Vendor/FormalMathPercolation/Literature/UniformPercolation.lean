@@ -11,9 +11,13 @@ Copyright 2026 Anthropic, PBC; licensed under the Apache License, Version 2.0 (s
 `LatticeProb.Vendor.FormalMathPercolation.*`); deprecated lemma names are replaced by their current
 names (`Set.mem_setOf_eq`).
 -/
-import LatticeProb.Percolation.FormalMath.Literature.ConnectivityProofs
-import LatticeProb.Percolation.FormalMath.Literature.SharpnessDCTProofs
-import LatticeProb.Percolation.FormalMath.Util.Linter
+module
+
+public import LatticeProb.Percolation.FormalMath.Literature.ConnectivityProofs
+public import LatticeProb.Percolation.FormalMath.Literature.SharpnessDCTProofs
+public import LatticeProb.Percolation.FormalMath.Util.Linter
+
+@[expose] public section
 
 /-!
 # Uniform percolation from large sets: `P_p(S ↔ ∞) → 1` as `|S| → ∞`, uniformly in `S`

@@ -13,8 +13,12 @@ Bernoulli percolation*, Ann. Probab. 24 (1996), Section 4; the tail of the halo 
 by a Peierls bound on the block events instead of by stochastic domination and a large-deviation
 estimate for sums of cluster sizes.
 -/
-import Exploding.Support.APBlockSurgery
-import Exploding.Support.APBlockPeierls
+module
+
+public import Exploding.Support.APBlockSurgery
+public import Exploding.Support.APBlockPeierls
+
+@[expose] public section
 
 open LatticeProb MeasureTheory
 open scoped ENNReal

@@ -4,7 +4,11 @@ wave in Section 4 of `paper/corrected-arxiv/exploding-corrected-arxiv.tex`: one 
 dominates one step of the wave recursion when the frozen value is in `{0, 1}`
 and the frozen sandpile is at most `4d - 1`.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 set_option linter.unusedVariables false
 

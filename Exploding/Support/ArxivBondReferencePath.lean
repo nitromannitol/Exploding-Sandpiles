@@ -1,7 +1,11 @@
-import LatticeProb.Graph.Zd
-import Exploding.Support.ArxivP1RenormGeometry
-import Exploding.Support.ExtMHProof11
-import Exploding.Support.ExtAPDefs
+module
+
+public import LatticeProb.Graph.Zd
+public import Exploding.Support.ArxivP1RenormGeometry
+public import Exploding.Support.ExtMHProof11
+public import Exploding.Support.ExtAPDefs
+
+@[expose] public section
 
 /-!
 # Short connected reference sets

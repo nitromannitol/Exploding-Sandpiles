@@ -11,7 +11,11 @@ computable one-step map, prove that it is local — the value at column `x` at
 `t+1` depends only on columns `x-1, x, x+1` at `t` — and check the `12`-step
 period by kernel `decide` on the finite table.
 -/
-import Exploding.Support.CEProof
+module
+
+public import Exploding.Support.CEProof
+
+@[expose] public section
 
 namespace Exploding
 

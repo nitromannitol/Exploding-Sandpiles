@@ -7,9 +7,13 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`, `Set.setOf_and`).
 -/
-import Exploding.Rigidity.Percolation.Bootstrap.ModelBridge
-import Exploding.Rigidity.Percolation.RestrictedReachability
-import Exploding.Rigidity.Proofs.Percolation.SupercriticalUniqueness
+module
+
+public import Exploding.Rigidity.Percolation.Bootstrap.ModelBridge
+public import Exploding.Rigidity.Percolation.RestrictedReachability
+public import Exploding.Rigidity.Proofs.Percolation.SupercriticalUniqueness
+
+@[expose] public section
 
 /-!
 # Local inputs of the static renormalization

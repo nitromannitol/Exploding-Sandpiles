@@ -9,8 +9,12 @@ subadditive along the shift, proves the subadditivity of the limit `L`, and
 assembles the deterministic limit shape from `L` and the extension.  The
 per-direction limit itself comes from `king_lipKingman` in `KingmanBAWire.lean`.
 -/
-import Exploding.Support.LWCProof7
-import Exploding.Support.MKingman
+module
+
+public import Exploding.Support.LWCProof7
+public import Exploding.Support.MKingman
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 open scoped BigOperators

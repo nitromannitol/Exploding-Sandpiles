@@ -22,7 +22,11 @@ The last claim `hpodo` of
   follows from the sharper claim that the pile topples every
   positive-penultimate-wave site at least twice.
 -/
-import Exploding.Support.ASProof6
+module
+
+public import Exploding.Support.ASProof6
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory
 

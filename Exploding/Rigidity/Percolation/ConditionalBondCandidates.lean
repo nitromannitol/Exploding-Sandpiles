@@ -7,7 +7,11 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`, `measurableSet_setOf`); two `haveI` become `have`; one `letI` becomes `let`.
 -/
-import Exploding.Rigidity.Percolation.SelectedBondMarkThresholds
+module
+
+public import Exploding.Rigidity.Percolation.SelectedBondMarkThresholds
+
+@[expose] public section
 
 /-!
 # Conditional opening of selected boundary bonds

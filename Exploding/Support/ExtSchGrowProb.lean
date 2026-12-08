@@ -4,8 +4,12 @@ sum, over the sizes `a` from `L` to `s`, of the bound `g a` for the failure of a
 of size `a` in one dimension less.  Each layer is a near-cube of size `L + t / |J|` along
 `J.erase (dir t)` (or empty), and each size occurs at most `|J|` times.
 -/
-import Exploding.Support.ExtSchSchedLayer
-import Exploding.Support.ExtSchProb
+module
+
+public import Exploding.Support.ExtSchSchedLayer
+public import Exploding.Support.ExtSchProb
+
+@[expose] public section
 
 namespace Exploding
 

@@ -8,8 +8,12 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.compl_setOf`).
 -/
-import Exploding.Rigidity.Percolation.SlabCrossings
-import Exploding.Rigidity.Percolation.IntegerCube
+module
+
+public import Exploding.Rigidity.Percolation.SlabCrossings
+public import Exploding.Rigidity.Percolation.IntegerCube
+
+@[expose] public section
 
 /-!
 # Disjoint slabs in a lattice cube

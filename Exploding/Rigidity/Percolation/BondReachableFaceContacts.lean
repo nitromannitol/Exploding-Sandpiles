@@ -7,7 +7,11 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`measurableSet_setOf`, `measurable_pi_lambda`).
 -/
-import Exploding.Rigidity.Percolation.BondRandomFaceContacts
+module
+
+public import Exploding.Rigidity.Percolation.BondRandomFaceContacts
+
+@[expose] public section
 
 /-!
 # Reachable face contacts

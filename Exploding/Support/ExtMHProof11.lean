@@ -4,8 +4,12 @@ closedness of the clusters and holes are proved from generic induced-graph facts
 the only remaining percolation inputs are named explicitly: uniqueness of the infinite
 cluster, localisation of the hole boundary, and the isoperimetric size of that boundary.
 -/
-import Exploding.Support.ExtMHProof10
-import Exploding.Support.ExtMHBase
+module
+
+public import Exploding.Support.ExtMHProof10
+public import Exploding.Support.ExtMHBase
+
+@[expose] public section
 
 namespace Exploding
 

@@ -6,8 +6,12 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.SelectedPathSegment
-import LatticeProb.Lattice.PathBoundingRectangle
+module
+
+public import Exploding.Rigidity.Percolation.SelectedPathSegment
+public import LatticeProb.Lattice.PathBoundingRectangle
+
+@[expose] public section
 
 /-!
 # Geometry of path segments

@@ -4,7 +4,11 @@ of a hole meeting `cent d n` lies in `cent d (n + R)` whenever `R` bounds the su
 diameter from a point of `cent d n`.  The assembly applies the bad event at the hole's own
 scale.
 -/
-import Exploding.Support.ExtMHProof16
+module
+
+public import Exploding.Support.ExtMHProof16
+
+@[expose] public section
 
 namespace Exploding
 

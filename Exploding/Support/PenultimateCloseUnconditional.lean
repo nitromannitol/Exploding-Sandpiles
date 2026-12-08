@@ -1,5 +1,9 @@
-import Exploding.Support.PenultimateClusterUnconditional
-import Exploding.Support.PenultimateUpperBoundUnconditional
+module
+
+public import Exploding.Support.PenultimateClusterUnconditional
+public import Exploding.Support.PenultimateUpperBoundUnconditional
+
+@[expose] public section
 
 /-!
 # Comparison of the last and penultimate arrivals

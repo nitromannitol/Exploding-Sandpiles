@@ -10,9 +10,13 @@ by their current names (`Set.mem_setOf_eq`, `dif_pos`, `measurable_pi_lambda`); 
 `have`; the `haveI` stating that the image law of the two marks is a probability measure, by the
 removed `Measure.isProbabilityMeasure_map`, is dropped, since that instance is now inferred.
 -/
-import Exploding.Rigidity.Percolation.SlabFiniteEnergy
-import Exploding.Support.LatticeBond.Critical
-import Mathlib.Probability.Independence.Process.Basic
+module
+
+public import Exploding.Rigidity.Percolation.SlabFiniteEnergy
+public import Exploding.Support.LatticeBond.Critical
+public import Mathlib.Probability.Independence.Process.Basic
+
+@[expose] public section
 
 /-!
 # Parameters for bond sprinkling

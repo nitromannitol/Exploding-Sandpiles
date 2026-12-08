@@ -6,8 +6,12 @@ is independent, so the chance of a bad set of size `s` is at most `(1 - δ)^{s/3
 Counting the `*`-connected sets against the geometric size of a separating set
 gives the exponential bound.
 -/
-import Exploding.Support.ExtAPProof2
-import Exploding.Support.RNProofGraph
+module
+
+public import Exploding.Support.ExtAPProof2
+public import Exploding.Support.RNProofGraph
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory ProbabilityTheory
 

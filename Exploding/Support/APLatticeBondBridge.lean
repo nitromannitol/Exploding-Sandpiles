@@ -8,10 +8,14 @@ of `Exploding.LatticeBond.Bond d`.  Reindexing a configuration along this biject
 percolation probabilities agree, and every density above `bondCritical d` lies above
 `criticalProbability d`.  Connection probabilities inside a set transfer through `openIn`.
 -/
-import Exploding.Support.LatticeBond.Critical
-import Exploding.Rigidity.External.WellConnected
-import Exploding.Support.APVendoredBridge
-import Exploding.Support.ExtAPProof14
+module
+
+public import Exploding.Support.LatticeBond.Critical
+public import Exploding.Rigidity.External.WellConnected
+public import Exploding.Support.APVendoredBridge
+public import Exploding.Support.ExtAPProof14
+
+@[expose] public section
 
 open LatticeProb MeasureTheory ProbabilityTheory Relation
 open scoped ENNReal

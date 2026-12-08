@@ -8,8 +8,12 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 (`Set.mem_setOf_eq`); `Finset.prod_le_prod` with nonnegativity hypotheses becomes
 `Finset.prod_le_prod₀`; the unused simp argument `Subtype.coe_mk` is removed.
 -/
-import Exploding.Rigidity.Percolation.BoundaryCandidatesEnergy
-import Mathlib.MeasureTheory.Constructions.UnitInterval
+module
+
+public import Exploding.Rigidity.Percolation.BoundaryCandidatesEnergy
+public import Mathlib.MeasureTheory.Constructions.UnitInterval
+
+@[expose] public section
 
 /-!
 # Uniform marks on bonds

@@ -6,8 +6,12 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.BoundaryCandidatePaths
-import Exploding.Rigidity.Percolation.LatticeBoundaryBonds
+module
+
+public import Exploding.Rigidity.Percolation.BoundaryCandidatePaths
+public import Exploding.Rigidity.Percolation.LatticeBoundaryBonds
+
+@[expose] public section
 
 /-!
 # Candidate exits from a finite explored set

@@ -10,7 +10,11 @@ Each frozen odometer `η ↦ fodo (Vᶜ) η w₀ t x` is measurable in the backg
 `x`, and `Recurrent η` a countable intersection of those over finite domains `V`.
 Nothing beyond the definitions is assumed.
 -/
-import Exploding.Support.BCProofAux
+module
+
+public import Exploding.Support.BCProofAux
+
+@[expose] public section
 
 namespace Exploding
 

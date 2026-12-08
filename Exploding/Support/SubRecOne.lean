@@ -1,8 +1,12 @@
 /-
 The recurrence odometer of Proposition 7.3 of `paper/corrected-arxiv/exploding-corrected-arxiv.tex`.
 -/
-import Exploding.Support.SubMax
-import Exploding.Support.SubTopple
+module
+
+public import Exploding.Support.SubMax
+public import Exploding.Support.SubTopple
+
+@[expose] public section
 
 namespace Exploding
 

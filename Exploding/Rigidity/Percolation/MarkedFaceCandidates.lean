@@ -7,8 +7,12 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`measurable_pi_lambda`).
 -/
-import Exploding.Rigidity.Percolation.FaceSeedCandidateAbundance
-import Exploding.Rigidity.Percolation.ConditionalBondCandidates
+module
+
+public import Exploding.Rigidity.Percolation.FaceSeedCandidateAbundance
+public import Exploding.Rigidity.Percolation.ConditionalBondCandidates
+
+@[expose] public section
 
 /-!
 # Uniform-mark candidates for outward seed connections

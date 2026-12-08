@@ -10,8 +10,12 @@ event is then bounded by the geometric series
 geometric input `xap11_FiniteClusterReduction` that a finite cluster has an
 all-bad `*`-connected boundary of `s` sites inside the ball of radius `s`.
 -/
-import Exploding.Support.ExtAPProof8
-import Mathlib.Data.Fintype.EquivFin
+module
+
+public import Exploding.Support.ExtAPProof8
+public import Mathlib.Data.Fintype.EquivFin
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory
 open scoped Classical

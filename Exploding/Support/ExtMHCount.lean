@@ -4,8 +4,12 @@ a connected finite set of sites is the support of a closed king walk of length a
 its number of vertices, so the `*`-connected sets of `m` sites through a fixed point are at
 most `(3 ^ d) ^ (2 * (m - 1))` in number.
 -/
-import Exploding.Support.ExtMHBase
-import Mathlib.Combinatorics.SimpleGraph.Acyclic
+module
+
+public import Exploding.Support.ExtMHBase
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
+
+@[expose] public section
 
 namespace Exploding
 

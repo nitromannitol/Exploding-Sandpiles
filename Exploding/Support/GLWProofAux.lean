@@ -44,13 +44,17 @@ events) in `glw_shift_ergodic`, `hcore` (the subadditive core) in
 `glw_kingman_linear`, and `hlocal` (the local cluster bound) in
 `glw_cluster_lipschitz`.
 -/
-import Exploding.Support.Hypotheses
-import Exploding.Support.SquareLowerBoundExponential
-import Exploding.External.LiggettSchonmannStacey
-import Exploding.External.LiggettSchonmannStaceyBoundedDegree
-import Exploding.External.MathieuHoles
-import Exploding.External.AntalPisztora
-import LatticeProb.Prob.ErgodicTheorems.ZeroOne
+module
+
+public import Exploding.Support.Hypotheses
+public import Exploding.Support.SquareLowerBoundExponential
+public import Exploding.External.LiggettSchonmannStacey
+public import Exploding.External.LiggettSchonmannStaceyBoundedDegree
+public import Exploding.External.MathieuHoles
+public import Exploding.External.AntalPisztora
+public import LatticeProb.Prob.ErgodicTheorems.ZeroOne
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 

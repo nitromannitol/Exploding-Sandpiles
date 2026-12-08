@@ -3,8 +3,12 @@ Proposition 5.1 of the paper (generalized last wave), the Section-3 assembly, pa
 explosion from the last wave, the transfer from the penultimate-cluster arrival times to the
 last-wave arrival times, and the pieces of the Section-3 assembly `glws_Section3`.
 -/
-import Exploding.Support.GLWSec3F
-import Exploding.Support.ASProof4
+module
+
+public import Exploding.Support.GLWSec3F
+public import Exploding.Support.ASProof4
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 open scoped Classical

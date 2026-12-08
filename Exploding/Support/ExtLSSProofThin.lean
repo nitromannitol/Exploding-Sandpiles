@@ -5,7 +5,11 @@ it is almost surely contained in the set of occupied coordinates of the given
 field.  The one-site extension step is the weighted local-lemma estimate of
 `Exploding.Support.ExtLSSProofLLL`.
 -/
-import Exploding.Support.ExtLSSProofLLL
+module
+
+public import Exploding.Support.ExtLSSProofLLL
+
+@[expose] public section
 
 open MeasureTheory ProbabilityTheory
 

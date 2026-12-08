@@ -1,5 +1,9 @@
-import Exploding.Support.ArxivBondReferencePath
-import Exploding.Support.ArxivBondClusterUnionTail
+module
+
+public import Exploding.Support.ArxivBondReferencePath
+public import Exploding.Support.ArxivBondClusterUnionTail
+
+@[expose] public section
 
 /-!
 # Bad-cluster tail along a short reference set

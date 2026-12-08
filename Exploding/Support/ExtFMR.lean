@@ -7,8 +7,12 @@ a site could exceed `w`, it would be unstable although all its neighbours have
 been toppled at most as often as under `w`, which makes its Laplacian at most
 that of `w`, a stable configuration.
 -/
-import Exploding.External.FeyMeesterRedig
-import LatticeProb.Sandpile.FeyMeesterRedigLeastActionProved
+module
+
+public import Exploding.External.FeyMeesterRedig
+public import LatticeProb.Sandpile.FeyMeesterRedigLeastActionProved
+
+@[expose] public section
 
 open Exploding
 

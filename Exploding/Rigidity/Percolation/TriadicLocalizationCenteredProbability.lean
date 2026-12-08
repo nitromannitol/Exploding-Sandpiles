@@ -8,8 +8,12 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Percolation.TriadicLocalizationCentered
-import Exploding.Rigidity.Percolation.TriadicLocalizationSharp
+module
+
+public import Exploding.Rigidity.Percolation.TriadicLocalizationCentered
+public import Exploding.Rigidity.Percolation.TriadicLocalizationSharp
+
+@[expose] public section
 
 /-!
 # Localization for good-cube events with centered support

@@ -14,8 +14,12 @@ The main statements are `Exploding.explosion_criteria_dim_one`, with the hypothe
 published proposition, and `Exploding.explosion_criteria_of_one_le`, which combines it with
 `Exploding.Frozen.explosion_criteria` for `d ≥ 2`.
 -/
-import Exploding.Frozen.ExplosionCriteria
-import Exploding.Support.ApproximateSubadditiveP1
+module
+
+public import Exploding.Frozen.ExplosionCriteria
+public import Exploding.Support.ApproximateSubadditiveP1
+
+@[expose] public section
 
 namespace Exploding
 

@@ -1,4 +1,8 @@
-import Exploding.Support.ArxivBondMarkedAnimals
+module
+
+public import Exploding.Support.ArxivBondMarkedAnimals
+
+@[expose] public section
 
 /-!
 # Finite marked animals from connected sets

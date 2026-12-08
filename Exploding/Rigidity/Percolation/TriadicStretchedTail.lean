@@ -7,8 +7,12 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.Support.LatticeBond.*`); the namespace `LatticeProb.Percolation` of that model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.TriadicStoppingTail
-import Mathlib.Analysis.SpecialFunctions.Exp
+module
+
+public import Exploding.Rigidity.Percolation.TriadicStoppingTail
+public import Mathlib.Analysis.SpecialFunctions.Exp
+
+@[expose] public section
 
 /-!
 # Stretched-exponential bounds for stopping cubes

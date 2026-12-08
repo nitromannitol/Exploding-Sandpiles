@@ -8,7 +8,11 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.LatticeBond`; `Finset.prod_le_prod` with nonnegativity hypotheses becomes
 `Finset.prod_le_prod₀`.
 -/
-import Exploding.Rigidity.Percolation.TriadicGoodIndependence
+module
+
+public import Exploding.Rigidity.Percolation.TriadicGoodIndependence
+
+@[expose] public section
 
 /-!
 # Independent local events

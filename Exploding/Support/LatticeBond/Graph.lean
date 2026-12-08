@@ -10,7 +10,11 @@ Changes: the namespace `LatticeProb.Percolation` is renamed `Exploding.LatticeBo
 docstring about them, are omitted, and so is the import of `LatticeProb.Network.Basic` they use;
 `allOpen_two_degree` is omitted.
 -/
-import Exploding.Support.LatticeBond.Model
+module
+
+public import Exploding.Support.LatticeBond.Model
+
+@[expose] public section
 
 /-!
 # The open graph of a lattice bond configuration

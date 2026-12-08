@@ -8,7 +8,11 @@ reflection `x_i ↦ c - x_i` are lattice symmetries; the frozen odometer `fodo`
 commutes with them, which transports crossing of one face of one tile to crossing
 of any other face of any other tile.
 -/
-import Exploding.Support.Hypotheses
+module
+
+public import Exploding.Support.Hypotheses
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory
 

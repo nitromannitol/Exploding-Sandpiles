@@ -8,7 +8,11 @@ is a long lit path; it lights a tile of `C_∞` within a polylogarithmic distanc
 `x`, which contain the penultimate cluster of `x`, within a further polylogarithmic time
 (`glws_light_near`).
 -/
-import Exploding.Support.S3CloseF
+module
+
+public import Exploding.Support.S3CloseF
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 

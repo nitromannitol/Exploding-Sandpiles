@@ -6,8 +6,12 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.TriadicLocalizationProbability
-import Exploding.Rigidity.Percolation.TriadicStretchedTail
+module
+
+public import Exploding.Rigidity.Percolation.TriadicLocalizationProbability
+public import Exploding.Rigidity.Percolation.TriadicStretchedTail
+
+@[expose] public section
 
 /-!
 # Stretched-exponential localization of stopping partitions

@@ -8,9 +8,13 @@ formal-math modules `Rigidity.Vendor.FormalMathPercolation.*` become their copie
 `LatticeProb.Percolation` of the Lattice-Probability bond model becomes `Exploding.LatticeBond`;
 deprecated lemma names are replaced by their current names (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Percolation.Bootstrap.Recursion
-import Exploding.Rigidity.Percolation.SlabRectangularConnectivity
-import LatticeProb.Percolation.FormalMath.Literature.HarrisInequality
+module
+
+public import Exploding.Rigidity.Percolation.Bootstrap.Recursion
+public import Exploding.Rigidity.Percolation.SlabRectangularConnectivity
+public import LatticeProb.Percolation.FormalMath.Literature.HarrisInequality
+
+@[expose] public section
 
 /-!
 # Iterating the bootstrap

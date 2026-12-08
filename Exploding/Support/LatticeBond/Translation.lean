@@ -6,7 +6,11 @@ Changes: the namespace `LatticeProb.Percolation` is renamed `Exploding.LatticeBo
 `LatticeProb`; the imports of the bond model `LatticeProb.Prob.Percolation.Lattice*` are its copies
 `Exploding.Support.LatticeBond.*`.
 -/
-import Exploding.Support.LatticeBond.Graph
+module
+
+public import Exploding.Support.LatticeBond.Graph
+
+@[expose] public section
 
 /-!
 # Translation of canonical unordered lattice bonds

@@ -8,9 +8,13 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Percolation.TriadicStoppingMeasurable
-import Exploding.Rigidity.Percolation.TriadicStretchedTail
-import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
+module
+
+public import Exploding.Rigidity.Percolation.TriadicStoppingMeasurable
+public import Exploding.Rigidity.Percolation.TriadicStretchedTail
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
+
+@[expose] public section
 
 /-!
 # Good cubes from well-connected cubes

@@ -1,4 +1,8 @@
-import Exploding.Support.Hypotheses
+module
+
+public import Exploding.Support.Hypotheses
+
+@[expose] public section
 
 /-!
 # Uniform box-crossing probabilities

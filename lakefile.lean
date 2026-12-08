@@ -5,7 +5,7 @@ package «exploding-sandpiles» where
   leanOptions := #[⟨`autoImplicit, false⟩]
 
 require «lattice-probability» from git
-  "https://github.com/nitromannitol/Lattice-Probability.git" @ "4813e841be22ce80bb1ad2d24ba606a63eb98b8a"
+  "https://github.com/nitromannitol/Lattice-Probability.git" @ "696c095c298f90b1f0a6f735e4d372ebd1f96c20"
 
 require mathlib from git
   "https://github.com/leanprover-community/mathlib4.git" @ "065356127b1dc0016f66b7283ce0ce2c4055aa55"

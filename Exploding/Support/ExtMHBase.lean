@@ -5,7 +5,11 @@ facts quoted from the literature (the `*`-connectedness of the boundary between 
 sets, and the exponential count of `*`-connected sets), the sup-norm, boxes, and the growth of a
 `*`-connected set of prescribed size inside a larger one.
 -/
-import Exploding.Support.Percolation
+module
+
+public import Exploding.Support.Percolation
+
+@[expose] public section
 
 namespace Exploding
 

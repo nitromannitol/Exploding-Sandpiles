@@ -10,10 +10,14 @@ Copyright 2026 Anthropic, PBC; licensed under the Apache License, Version 2.0 (s
 (the modules that Lattice-Probability also copies are imported from its copies
 `LatticeProb.Vendor.FormalMathPercolation.*`).
 -/
-import LatticeProb.Percolation.FormalMath.Literature.Basic
-import LatticeProb.Percolation.FormalMath.Literature.BernoulliPercolation
-import LatticeProb.Percolation.FormalMath.Literature.LatticeModels.LatticeGraph
-import LatticeProb.Percolation.FormalMath.Util.Linter
+module
+
+public import LatticeProb.Percolation.FormalMath.Literature.Basic
+public import LatticeProb.Percolation.FormalMath.Literature.BernoulliPercolation
+public import LatticeProb.Percolation.FormalMath.Literature.LatticeModels.LatticeGraph
+public import LatticeProb.Percolation.FormalMath.Util.Linter
+
+@[expose] public section
 
 /-!
 # Continuity of the percolation probability at criticality (`θ(p_c) = 0`)

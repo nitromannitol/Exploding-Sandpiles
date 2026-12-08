@@ -8,8 +8,12 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Percolation.TriadicWellConnectedEdgeSigma
-import Exploding.Support.LatticeBond.Probability
+module
+
+public import Exploding.Rigidity.Percolation.TriadicWellConnectedEdgeSigma
+public import Exploding.Support.LatticeBond.Probability
+
+@[expose] public section
 
 /-!
 # Independence of local good-cube events

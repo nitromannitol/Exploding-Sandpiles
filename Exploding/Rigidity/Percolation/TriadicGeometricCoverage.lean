@@ -7,8 +7,12 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.Support.LatticeBond.*`); the namespace `LatticeProb.Percolation` of that model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.TriadicStableCoverage
-import Mathlib.Analysis.SpecificLimits.Basic
+module
+
+public import Exploding.Rigidity.Percolation.TriadicStableCoverage
+public import Mathlib.Analysis.SpecificLimits.Basic
+
+@[expose] public section
 
 /-!
 # Geometric bounds for stable cube coverage

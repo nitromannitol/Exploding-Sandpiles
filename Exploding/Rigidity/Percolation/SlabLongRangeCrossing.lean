@@ -8,7 +8,11 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.LatticeBond`; `Finset.prod_le_prod` with nonnegativity hypotheses becomes
 `Finset.prod_le_prod₀`.
 -/
-import Exploding.Rigidity.Percolation.TargetConnectionHarris
+module
+
+public import Exploding.Rigidity.Percolation.TargetConnectionHarris
+
+@[expose] public section
 
 /-!
 # Rooted crossings from long-range connections

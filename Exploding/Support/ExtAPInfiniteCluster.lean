@@ -16,7 +16,11 @@ The file also proves that the full high-density bound is equivalent to the
 conjunction of the two halves (`xmi_highDensity_iff_bounds`), so the
 infinite half is precisely the missing complement and cannot be dropped.
 -/
-import Exploding.Support.ExtAPProof18
+module
+
+public import Exploding.Support.ExtAPProof18
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory
 open scoped Classical

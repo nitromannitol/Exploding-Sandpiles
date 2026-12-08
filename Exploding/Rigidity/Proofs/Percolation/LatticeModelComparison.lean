@@ -9,8 +9,12 @@ bond model `LatticeProb.Prob.Percolation.Lattice*` becomes its copy
 `Exploding.Support.LatticeBond.*`); the namespace `LatticeProb.Percolation` of the
 Lattice-Probability bond model becomes `Exploding.LatticeBond`.
 -/
-import Exploding.Support.LatticeBond.UniqueClusterEvent
-import LatticeProb.Percolation.FormalMath.Literature.UniquenessInfiniteCluster
+module
+
+public import Exploding.Support.LatticeBond.UniqueClusterEvent
+public import LatticeProb.Percolation.FormalMath.Literature.UniquenessInfiniteCluster
+
+@[expose] public section
 
 /-!
 # Comparison of lattice bond models

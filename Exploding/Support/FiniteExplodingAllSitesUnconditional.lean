@@ -1,4 +1,8 @@
-import Exploding.Support.FiniteExplodingUnconditional
+module
+
+public import Exploding.Support.FiniteExplodingUnconditional
+
+@[expose] public section
 
 /-!
 # Last waves at all sites

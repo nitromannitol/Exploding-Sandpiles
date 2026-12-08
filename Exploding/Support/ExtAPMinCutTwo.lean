@@ -14,7 +14,11 @@ uses only the elementary minimality consequences already available in
 sub-cuts of a cut, using the fact that the sub-cut relation on a finite set `Finset` is
 well founded.
 -/
-import Exploding.Support.ExtAPMinCut
+module
+
+public import Exploding.Support.ExtAPMinCut
+
+@[expose] public section
 
 open Exploding LatticeProb
 open scoped Classical

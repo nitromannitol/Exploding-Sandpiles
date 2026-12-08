@@ -8,8 +8,12 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.Lattice*` becomes i
 Lattice-Probability bond model becomes `Exploding.LatticeBond`; deprecated lemma names are replaced
 by their current names (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Proofs.Percolation.BondLawComparison
-import Exploding.Support.LatticeBond.Critical
+module
+
+public import Exploding.Rigidity.Proofs.Percolation.BondLawComparison
+public import Exploding.Support.LatticeBond.Critical
+
+@[expose] public section
 
 /-!
 # Comparison of lattice clusters

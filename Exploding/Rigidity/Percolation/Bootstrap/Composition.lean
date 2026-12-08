@@ -7,7 +7,11 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`, `measurableSet_setOf`, `measurable_pi_lambda`); two `letI` become `let`.
 -/
-import Exploding.Rigidity.Percolation.Bootstrap.SprinkledExit
+module
+
+public import Exploding.Rigidity.Percolation.Bootstrap.SprinkledExit
+
+@[expose] public section
 
 /-!
 # Composition of connection estimates by sprinkling

@@ -12,9 +12,13 @@ corrected proof it is an obligation of the Green-function and radius estimate, a
 is not established in this file.  The file is not the square lemma and uses no
 external radius theorem.
 -/
-import Exploding.Support.Toppling
-import Exploding.Support.LatticeSandpileBridge
-import LatticeProb.Sandpile.Parallel
+module
+
+public import Exploding.Support.Toppling
+public import Exploding.Support.LatticeSandpileBridge
+public import LatticeProb.Sandpile.Parallel
+
+@[expose] public section
 
 namespace Exploding
 

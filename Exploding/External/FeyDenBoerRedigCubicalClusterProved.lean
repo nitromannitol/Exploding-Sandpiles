@@ -1,5 +1,9 @@
-import Exploding.External.FeyDenBoerRedigCubicalCluster
-import LatticeProb.Sandpile.FeyDenBoerRedigCubicalClusterProved
+module
+
+public import Exploding.External.FeyDenBoerRedigCubicalCluster
+public import LatticeProb.Sandpile.FeyDenBoerRedigCubicalClusterProved
+
+@[expose] public section
 
 /-!
 # The result of Fey, den Boer and Redig, proved

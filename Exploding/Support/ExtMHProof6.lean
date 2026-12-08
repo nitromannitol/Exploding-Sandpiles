@@ -4,8 +4,12 @@ complement of an infinite connected set `C` whose volume exceeds the threshold h
 `*`-connected inner boundary of at least the prescribed size, because the neighbours of
 `B` outside `B` all lie in `C` and the boundary is `*`-connected in every dimension.
 -/
-import Exploding.Support.ExtMHProof5
-import Exploding.Support.Vocab
+module
+
+public import Exploding.Support.ExtMHProof5
+public import Exploding.Support.Vocab
+
+@[expose] public section
 
 namespace Exploding
 

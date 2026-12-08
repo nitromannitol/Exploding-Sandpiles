@@ -7,7 +7,11 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.Support.LatticeBond.*`); the namespace `LatticeProb.Percolation` of that model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Support.LatticeBond.Model
+module
+
+public import Exploding.Support.LatticeBond.Model
+
+@[expose] public section
 
 /-!
 # Triadic cubes of the integer lattice

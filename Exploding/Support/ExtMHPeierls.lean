@@ -6,7 +6,11 @@ are summable in `n` when `2 · 6^d · K · (1 - q) < 1`, so almost surely the ev
 large `n`; and a finite `*`-connected all-closed set of the right size near the box realises
 the event.
 -/
-import Exploding.Support.ExtMHProof10
+module
+
+public import Exploding.Support.ExtMHProof10
+
+@[expose] public section
 
 namespace Exploding
 

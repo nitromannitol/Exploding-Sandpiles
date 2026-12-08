@@ -6,7 +6,11 @@ Changes: the namespace `LatticeProb.Percolation` is renamed `Exploding.LatticeBo
 `LatticeProb`; the import of `LatticeProb.Prob.Percolation.LatticeBondInfiniteEvent` is its copy
 `Exploding.Support.LatticeBond.InfiniteEvent`.
 -/
-import Exploding.Support.LatticeBond.InfiniteEvent
+module
+
+public import Exploding.Support.LatticeBond.InfiniteEvent
+
+@[expose] public section
 
 /-!
 # Critical probability of the lattice bond model

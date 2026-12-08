@@ -7,8 +7,12 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.Support.LatticeBond.*`); the namespace `LatticeProb.Percolation` of that model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.TriadicWellConnectedEvent
-import Exploding.Rigidity.Percolation.TriadicLocalizationCentered
+module
+
+public import Exploding.Rigidity.Percolation.TriadicWellConnectedEvent
+public import Exploding.Rigidity.Percolation.TriadicLocalizationCentered
+
+@[expose] public section
 
 /-!
 # Geometry of well-connectedness test cubes

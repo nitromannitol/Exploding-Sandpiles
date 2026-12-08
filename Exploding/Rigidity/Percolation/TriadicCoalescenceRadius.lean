@@ -6,8 +6,12 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.TriadicCoalescenceScales
-import Exploding.Rigidity.Percolation.CrossingRadiusAdapter
+module
+
+public import Exploding.Rigidity.Percolation.TriadicCoalescenceScales
+public import Exploding.Rigidity.Percolation.CrossingRadiusAdapter
+
+@[expose] public section
 
 /-!
 # Coalescence from radius estimates

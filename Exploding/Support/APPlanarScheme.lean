@@ -12,9 +12,13 @@ zero (Bollobás–Riordan, *Percolation* (2006), Ch. 3, Lemma 9, proved in Latti
 and the renormalization step gives the Antal–Pisztora bound for every supercritical density in
 two dimensions.
 -/
-import Exploding.Support.APPlanarFrame
-import Exploding.Support.APPlanarCritical
-import Exploding.Support.APBlockReduction
+module
+
+public import Exploding.Support.APPlanarFrame
+public import Exploding.Support.APPlanarCritical
+public import Exploding.Support.APBlockReduction
+
+@[expose] public section
 
 open LatticeProb Relation LQGMetric MeasureTheory Filter Topology
 open scoped ENNReal

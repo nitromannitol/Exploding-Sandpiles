@@ -4,8 +4,12 @@ scale `N`, the sites of a set of blocks, sup-norm cubes of blocks, the window of
 bonds inside a window, and the cardinality bounds used to compare chemical distances with
 numbers of blocks.
 -/
-import Exploding.Support.ArxivBondConfinedDistance
-import Exploding.Support.ArxivBondReachWalk
+module
+
+public import Exploding.Support.ArxivBondConfinedDistance
+public import Exploding.Support.ArxivBondReachWalk
+
+@[expose] public section
 
 namespace Exploding
 

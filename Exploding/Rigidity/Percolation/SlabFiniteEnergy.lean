@@ -7,8 +7,12 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Percolation.SlabRectangularConnectivity
-import Exploding.Rigidity.Percolation.TargetConnectionHarris
+module
+
+public import Exploding.Rigidity.Percolation.SlabRectangularConnectivity
+public import Exploding.Rigidity.Percolation.TargetConnectionHarris
+
+@[expose] public section
 
 /-!
 # Positive probability of finite open paths

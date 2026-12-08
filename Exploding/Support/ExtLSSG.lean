@@ -12,8 +12,12 @@ The two statements are otherwise word for word the same: the product law is
 `Measure.infinitePi` of the same Bernoulli law, and increasing events and
 independence of restrictions to finite sets of sites coincide.
 -/
-import Exploding.External.LiggettSchonmannStacey
-import Exploding.External.LiggettSchonmannStaceyBoundedDegree
+module
+
+public import Exploding.External.LiggettSchonmannStacey
+public import Exploding.External.LiggettSchonmannStaceyBoundedDegree
+
+@[expose] public section
 
 namespace Exploding
 

@@ -4,7 +4,11 @@ Layers of the growth schedule: the positions of the directions of `J`, the shape
 as near-cubes of the lower dimension whose size grows by one every round, and the number of
 layers of each size.
 -/
-import Exploding.Support.ExtSchSched
+module
+
+public import Exploding.Support.ExtSchSched
+
+@[expose] public section
 
 namespace Exploding
 

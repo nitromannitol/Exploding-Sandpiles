@@ -7,8 +7,12 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.Support.LatticeBond.*`); the namespace `LatticeProb.Percolation` of that model becomes
 `Exploding.LatticeBond`; `if_neg` becomes `ite_eq_right`.
 -/
-import Exploding.Rigidity.Percolation.SlabRootSurvival
-import Exploding.Rigidity.Percolation.SlabLongRangeCrossing
+module
+
+public import Exploding.Rigidity.Percolation.SlabRootSurvival
+public import Exploding.Rigidity.Percolation.SlabLongRangeCrossing
+
+@[expose] public section
 
 /-!
 # Transverse crossings of cube slabs

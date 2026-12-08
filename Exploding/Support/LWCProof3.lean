@@ -8,8 +8,12 @@ file covers the compact set by finitely many balls on which `N` barely moves, re
 centre by its rational direction and uses the Lipschitz bound for the rest.  All declarations are
 `lwc3_`-prefixed.
 -/
-import Exploding.Support.LWCProof2
-import Exploding.Support.Gen
+module
+
+public import Exploding.Support.LWCProof2
+public import Exploding.Support.Gen
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 

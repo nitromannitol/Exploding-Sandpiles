@@ -1,5 +1,9 @@
-import Exploding.MainTheoremsFdBRProved
-import Exploding.External.FeyLevinePeresRadiusProved
+module
+
+public import Exploding.MainTheoremsFdBRProved
+public import Exploding.External.FeyLevinePeresRadiusProved
+
+@[expose] public section
 
 /-!
 # Main results with both cited inputs of Lemma 3.1 proved

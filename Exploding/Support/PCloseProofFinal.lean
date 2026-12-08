@@ -7,7 +7,11 @@ Lemma 3.6 (the linear bound on `T̂`, used near the origin) and Proposition 2.2 
 cluster of good cubes, with small holes and a linear chemical distance), all of which are
 frozen statements used here as inputs.
 -/
-import Exploding.Support.PCloseProofMain
+module
+
+public import Exploding.Support.PCloseProofMain
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory
 

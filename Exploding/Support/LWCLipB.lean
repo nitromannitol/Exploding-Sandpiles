@@ -3,7 +3,11 @@ Support for the far Lipschitz bound of Proposition 3.1: the polynomial bookkeepi
 The total polylogarithmic overhead of the far case, written in the scale `Z`, is at most a fixed
 power of `Z`.
 -/
-import Exploding.Support.LWCLipA
+module
+
+public import Exploding.Support.LWCLipA
+
+@[expose] public section
 
 namespace Exploding
 

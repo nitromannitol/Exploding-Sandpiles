@@ -6,8 +6,12 @@ that it is nonnegative, subadditive, positively homogeneous and convex.  This fi
 supplies the floor comparison identifying `lwc6_infN` with `L` on lattice points,
 the linear bound and continuity, and assembles the extension (`lwc7_extend_exists`).
 -/
-import Exploding.Support.LWCProof6
-import Exploding.Support.MKingman
+module
+
+public import Exploding.Support.LWCProof6
+public import Exploding.Support.MKingman
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 open scoped BigOperators

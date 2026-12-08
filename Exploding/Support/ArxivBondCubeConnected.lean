@@ -1,5 +1,9 @@
-import Exploding.Support.ArxivBondCubeEnlargement
-import Exploding.Support.ExtMHBase
+module
+
+public import Exploding.Support.ArxivBondCubeEnlargement
+public import Exploding.Support.ExtMHBase
+
+@[expose] public section
 
 /-!
 # Connectivity of cube enlargements

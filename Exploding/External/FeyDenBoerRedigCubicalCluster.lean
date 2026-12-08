@@ -1,4 +1,8 @@
-import LatticeProb.Sandpile.FeyDenBoerRedigCubicalCluster
+module
+
+public import LatticeProb.Sandpile.FeyDenBoerRedigCubicalCluster
+
+@[expose] public section
 
 /-!
 # Cited input: cubical toppling clusters (Fey-den Boer and Redig)

@@ -7,10 +7,14 @@ the failure of the layers of a block at most one half, so that a block of size `
 with probability at least `π = p ^ (ℓ ^ k) / 2`, and the grid of blocks of side
 `Lb = ⌊√s⌋ + 1` gives the decay of the box.
 -/
-import Exploding.Support.ExtSchBlock
-import Exploding.Support.ExtSchGrid
-import Exploding.Support.ExtSchNum
-import Exploding.Support.ExtSchOne
+module
+
+public import Exploding.Support.ExtSchBlock
+public import Exploding.Support.ExtSchGrid
+public import Exploding.Support.ExtSchNum
+public import Exploding.Support.ExtSchOne
+
+@[expose] public section
 
 namespace Exploding
 

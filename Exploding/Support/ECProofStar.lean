@@ -4,7 +4,11 @@ The outer boundary of a connected set of the square lattice is `*`-connected
 mod-two parity argument: the indicator of the edges between the set and one part of
 its boundary is a cocycle, hence a coboundary, hence constant on connected sets.
 -/
-import Exploding.Support.ECProofPoincare
+module
+
+public import Exploding.Support.ECProofPoincare
+
+@[expose] public section
 
 namespace Exploding
 

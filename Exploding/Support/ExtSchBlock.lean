@@ -5,9 +5,13 @@ from the seed to the block is spanned along the other directions.  The seed and 
 disjoint sets of sites, so the two events are independent, and the layers fail with probability
 at most `|J|` times the sum of the bounds for one dimension less.
 -/
-import Exploding.Support.ExtSchGrow
-import Exploding.Support.ExtSchGrowProb
-import Exploding.Support.ExtSchSeed
+module
+
+public import Exploding.Support.ExtSchGrow
+public import Exploding.Support.ExtSchGrowProb
+public import Exploding.Support.ExtSchSeed
+
+@[expose] public section
 
 namespace Exploding
 

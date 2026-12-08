@@ -1,4 +1,8 @@
-import Exploding.Support.ArxivBondClusterBoundary
+module
+
+public import Exploding.Support.ArxivBondClusterBoundary
+
+@[expose] public section
 
 /-!
 # Open paths along good interfaces

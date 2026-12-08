@@ -7,7 +7,11 @@ at time `1 = |{x}|` forces this height to reach `2d`.  The proof evaluates the d
 `fodo` of `RecurrentOn {x}` at time `1` directly from the definitions, and assumes nothing
 beyond `Recurrent η`.
 -/
-import Exploding.Support.Wave
+module
+
+public import Exploding.Support.Wave
+
+@[expose] public section
 
 namespace Exploding
 

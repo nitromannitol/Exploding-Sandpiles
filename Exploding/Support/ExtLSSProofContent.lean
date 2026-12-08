@@ -5,7 +5,11 @@ empty.  This is the continuity-at-empty step that makes the projective family
 content sigma-subadditive, and hence gives the projective limit measure through
 Carathéodory's extension theorem.
 -/
-import Exploding.Support.ExtLSSProofDom
+module
+
+public import Exploding.Support.ExtLSSProofDom
+
+@[expose] public section
 
 open MeasureTheory Set Filter
 open scoped Topology

@@ -5,7 +5,11 @@ subset, weighted by the thinning.  Its marginals and support make it a coupling
 of the field to the product law, and the consistent family of these couplings is
 the input to the projective-limit construction of the global coupling.
 -/
-import Exploding.Support.ExtLSSProofCouple
+module
+
+public import Exploding.Support.ExtLSSProofCouple
+
+@[expose] public section
 
 open MeasureTheory Set Filter
 open scoped Topology ENNReal

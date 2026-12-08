@@ -6,8 +6,12 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Proofs.Percolation.LatticeModelComparison
-import Mathlib.Probability.Distributions.Bernoulli
+module
+
+public import Exploding.Rigidity.Proofs.Percolation.LatticeModelComparison
+public import Mathlib.Probability.Distributions.Bernoulli
+
+@[expose] public section
 
 /-!
 # Comparison of bond percolation laws

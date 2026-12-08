@@ -5,9 +5,13 @@ licensed under the Apache License 2.0.
 Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidity.*`); deprecated
 lemma names are replaced by their current names (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Percolation.Blocks.GridCrossing
-import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
-import Mathlib.MeasureTheory.Measure.Real
+module
+
+public import Exploding.Rigidity.Percolation.Blocks.GridCrossing
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
+public import Mathlib.MeasureTheory.Measure.Real
+
+@[expose] public section
 
 /-!
 # Two-point connections for dependent site percolation on a square of sites

@@ -8,7 +8,11 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 measure, by the removed `Measure.isProbabilityMeasure_map`, is dropped, since that instance is now
 inferred.
 -/
-import Exploding.Rigidity.Percolation.UniformBondMarks
+module
+
+public import Exploding.Rigidity.Percolation.UniformBondMarks
+
+@[expose] public section
 
 /-!
 # Bernoulli configurations from uniform marks

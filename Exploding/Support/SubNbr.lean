@@ -4,7 +4,11 @@ at the neighbours, which is the form Section 4 of `paper/corrected-arxiv/explodi
 the frozen odometer dominates the last wave off the frozen set, and on the
 frozen set the domination is read off the inner boundary.
 -/
-import Exploding.Support.Wave
+module
+
+public import Exploding.Support.Wave
+
+@[expose] public section
 
 namespace Exploding
 

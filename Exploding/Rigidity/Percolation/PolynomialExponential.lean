@@ -4,8 +4,12 @@ d5b6dd0b0019636ea3c88ad0f7da087a6ac194c3, file `Rigidity/Percolation/PolynomialE
 licensed under the Apache License 2.0.
 Changes: none apart from this header.
 -/
-import Mathlib.Analysis.Complex.Exponential
-import Mathlib.Tactic
+module
+
+public import Mathlib.Analysis.Complex.Exponential
+public import Mathlib.Tactic
+
+@[expose] public section
 
 /-!
 # Polynomial factors in exponential bounds

@@ -6,7 +6,11 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names (`if_neg`).
 -/
-import Exploding.Rigidity.Percolation.BondFaceSeeds
+module
+
+public import Exploding.Rigidity.Percolation.BondFaceSeeds
+
+@[expose] public section
 
 /-!
 # Face seed trials

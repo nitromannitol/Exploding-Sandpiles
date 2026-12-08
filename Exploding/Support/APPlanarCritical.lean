@@ -7,8 +7,12 @@ Through `map_openEdges_bondPercolation`, Kesten's theorem in the form `θ(p) = 0
 lower bounds for crossing events of translated rectangles, stated with the confined open paths
 `xap_Reach` of this repository.
 -/
-import Exploding.Support.APVendoredBridge
-import Exploding.Support.ExtAPDefs
+module
+
+public import Exploding.Support.APVendoredBridge
+public import Exploding.Support.ExtAPDefs
+
+@[expose] public section
 
 open LatticeProb MeasureTheory ProbabilityTheory Relation
 open scoped ENNReal

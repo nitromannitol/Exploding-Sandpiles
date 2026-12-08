@@ -6,8 +6,12 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.TriadicLocalizationStretched
-import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
+module
+
+public import Exploding.Rigidity.Percolation.TriadicLocalizationStretched
+public import Mathlib.MeasureTheory.Measure.Typeclasses.Probability
+
+@[expose] public section
 
 /-!
 # A one-power localization bound

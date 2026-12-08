@@ -6,7 +6,11 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`; one `letI` becomes `let`.
 -/
-import Exploding.Rigidity.Percolation.ExtinctionProbability
+module
+
+public import Exploding.Rigidity.Percolation.ExtinctionProbability
+
+@[expose] public section
 
 /-!
 # Decay of small nonempty boundary contact sets

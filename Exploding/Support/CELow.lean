@@ -4,7 +4,11 @@ Upper bounds on the arrival times `T(n e₁)` of the counterexample background o
 (`cel_subsol`) by which an explicit legal toppling schedule bounds the parallel
 odometer from below.
 -/
-import Exploding.Support.SubRelay
+module
+
+public import Exploding.Support.SubRelay
+
+@[expose] public section
 
 namespace Exploding
 

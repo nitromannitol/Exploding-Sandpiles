@@ -6,8 +6,12 @@ Changes: the module paths of the imports (the modules `Rigidity.Vendor.BonannoPe
 Bonanno's lean-formalizations become their copies `LatticeProb.Bonanno.LQGMetric.Perc.*` in
 Lattice-Probability).
 -/
-import LatticeProb.LQG.Metric.Perc.ExclusiveMain
-import LatticeProb.LQG.Metric.Perc.Peierls
+module
+
+public import LatticeProb.LQG.Metric.Perc.ExclusiveMain
+public import LatticeProb.LQG.Metric.Perc.Peierls
+
+@[expose] public section
 
 /-!
 # Good paths in a rectangle of sites

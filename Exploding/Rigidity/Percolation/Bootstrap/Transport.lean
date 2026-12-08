@@ -7,10 +7,14 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Percolation.Bootstrap.TwoChances
-import Exploding.Rigidity.Percolation.BondMarkSymmetry
-import Exploding.Rigidity.Percolation.VertexCutSymmetry
-import Exploding.Rigidity.Percolation.SignedCoordinateSymmetry
+module
+
+public import Exploding.Rigidity.Percolation.Bootstrap.TwoChances
+public import Exploding.Rigidity.Percolation.BondMarkSymmetry
+public import Exploding.Rigidity.Percolation.VertexCutSymmetry
+public import Exploding.Rigidity.Percolation.SignedCoordinateSymmetry
+
+@[expose] public section
 
 /-!
 # Transport of the bootstrap events by lattice symmetries

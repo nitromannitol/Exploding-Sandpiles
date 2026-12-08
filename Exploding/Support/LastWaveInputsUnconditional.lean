@@ -1,5 +1,9 @@
-import Exploding.Support.PenultimateCloseUnconditional
-import Exploding.Support.ApproximateSubadditiveUnconditional
+module
+
+public import Exploding.Support.PenultimateCloseUnconditional
+public import Exploding.Support.ApproximateSubadditiveUnconditional
+
+@[expose] public section
 
 /-!
 # Last-wave convergence inputs

@@ -7,8 +7,12 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.Support.LatticeBond.*`); the namespace `LatticeProb.Percolation` of that model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Support.LatticeBond.Critical
-import Exploding.Support.LatticeBond.Graph
+module
+
+public import Exploding.Support.LatticeBond.Critical
+public import Exploding.Support.LatticeBond.Graph
+
+@[expose] public section
 
 /-! Well-connected cubes (the definition before Proposition 2.3 of the corrected draft) and the
 literature input Proposition 2.3: a cube of radius `N` is well-connected with probability at least

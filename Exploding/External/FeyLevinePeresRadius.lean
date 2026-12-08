@@ -1,4 +1,8 @@
-import LatticeProb.Sandpile.FeyLevinePeresRadius
+module
+
+public import LatticeProb.Sandpile.FeyLevinePeresRadius
+
+@[expose] public section
 
 /-!
 # Cited input: outer radius of toppled sites (Fey, Levine and Peres)

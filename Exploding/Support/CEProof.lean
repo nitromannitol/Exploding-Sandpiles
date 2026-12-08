@@ -6,7 +6,11 @@ together with the real-analysis assembly of `T(n)/n`.  The Steps 3-4 material
 `hLow` and `hBdd`; those hypotheses are supplied by `Exploding/Support/CESlow4.lean`
 and `Exploding/Support/CELow4.lean`.
 -/
-import Exploding.Support.SubRelay
+module
+
+public import Exploding.Support.SubRelay
+
+@[expose] public section
 
 namespace Exploding
 

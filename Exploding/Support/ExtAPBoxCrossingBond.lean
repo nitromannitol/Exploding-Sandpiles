@@ -25,9 +25,13 @@ The confinement transfer is the standard duality step relating a free crossing
 supercritical extension is the RSW step extending the high-density range to all
 densities above the critical one.
 -/
-import Exploding.Support.ExtAPBridge
-import Exploding.Support.ExtAPMinCutStarFinal
-import Exploding.Support.ExtAPSupercritical
+module
+
+public import Exploding.Support.ExtAPBridge
+public import Exploding.Support.ExtAPMinCutStarFinal
+public import Exploding.Support.ExtAPSupercritical
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 open scoped Classical Topology ENNReal

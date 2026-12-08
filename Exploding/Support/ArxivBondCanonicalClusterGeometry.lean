@@ -1,4 +1,8 @@
-import Exploding.Support.ArxivBondCanonicalClusterTail
+module
+
+public import Exploding.Support.ArxivBondCanonicalClusterTail
+
+@[expose] public section
 
 /-!
 # Closure of the reference-set cluster enlargement

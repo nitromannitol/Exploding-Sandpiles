@@ -4,8 +4,12 @@ sup-norm radius one, good sites (every bond of the cube is open), clusters of ba
 open connectivity inside a prescribed set of sites, and the boundary hypothesis for
 connected sets of `ℤ^d` that the surgery around a cluster rests on.
 -/
-import Exploding.Support.Percolation
-import Exploding.Support.ECProofDyn
+module
+
+public import Exploding.Support.Percolation
+public import Exploding.Support.ECProofDyn
+
+@[expose] public section
 
 namespace Exploding
 

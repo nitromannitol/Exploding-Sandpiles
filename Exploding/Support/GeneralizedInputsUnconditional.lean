@@ -1,4 +1,8 @@
-import Exploding.Support.LimitShapeUnconditional
+module
+
+public import Exploding.Support.LimitShapeUnconditional
+
+@[expose] public section
 
 /-!
 # Generalized good-cube estimates

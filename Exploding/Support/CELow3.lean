@@ -3,7 +3,11 @@ Stacking the two-dimensional schedule of `CELow2` into `ℤ^{n+2}`: the profile 
 its legality (`cel_hstep`), and the resulting linear upper bound on the arrival times
 of the counterexample background.
 -/
-import Exploding.Support.CELow2
+module
+
+public import Exploding.Support.CELow2
+
+@[expose] public section
 
 namespace Exploding
 

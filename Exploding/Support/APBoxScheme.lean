@@ -15,8 +15,12 @@ Related Fields 104 (1996), Theorem 3.1, for `d ≥ 3`; it rests on the slab theo
 and Marstrand).  `PisztoraBoxEstimate d` asks only that both be small at some scale, and under
 it the Antal–Pisztora bound holds in dimension `d` (`chemicalDistance_of_boxEstimate`).
 -/
-import Exploding.Support.APBlockReduction
-import Exploding.Support.RNProofChem
+module
+
+public import Exploding.Support.APBlockReduction
+public import Exploding.Support.RNProofChem
+
+@[expose] public section
 
 open LatticeProb Relation MeasureTheory Filter Topology
 open scoped ENNReal

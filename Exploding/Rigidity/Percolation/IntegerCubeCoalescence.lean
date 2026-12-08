@@ -6,8 +6,12 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.IntegerCubeCoverGraph
-import Exploding.Rigidity.Percolation.IntegerCubeBufferedCover
+module
+
+public import Exploding.Rigidity.Percolation.IntegerCubeCoverGraph
+public import Exploding.Rigidity.Percolation.IntegerCubeBufferedCover
+
+@[expose] public section
 
 /-!
 # Coalescence through subcubes

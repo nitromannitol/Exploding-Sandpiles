@@ -6,9 +6,13 @@ is spanned.  So the box fails only if no block is spanned, which has probability
 `(1 - π) ^ N` by independence, or some layer of some schedule fails, which has probability at most
 `N` times the union bound over the layers of one schedule.
 -/
-import Exploding.Support.ExtSchGrow
-import Exploding.Support.ExtSchGrowProb
-import Exploding.Support.ExtSchSeed
+module
+
+public import Exploding.Support.ExtSchGrow
+public import Exploding.Support.ExtSchGrowProb
+public import Exploding.Support.ExtSchSeed
+
+@[expose] public section
 
 namespace Exploding
 

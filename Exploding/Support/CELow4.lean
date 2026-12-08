@@ -4,7 +4,11 @@ background of `paper/corrected-arxiv/exploding-corrected-arxiv.tex` Section 6, i
 consequences used by the frozen proof of `theorem:counterexample`: finiteness of the
 arrival time at the low-type points, and the eventual linear bound on `T(n)/n`.
 -/
-import Exploding.Support.CELow3
+module
+
+public import Exploding.Support.CELow3
+
+@[expose] public section
 
 namespace Exploding
 

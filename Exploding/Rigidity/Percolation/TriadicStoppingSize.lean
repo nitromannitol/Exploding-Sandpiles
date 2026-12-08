@@ -7,8 +7,12 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names (`if_false`,
 `if_neg`, `if_true`).
 -/
-import Exploding.Rigidity.Percolation.TriadicStoppingMeasurable
-import Exploding.Rigidity.Percolation.TriadicStochasticMoment
+module
+
+public import Exploding.Rigidity.Percolation.TriadicStoppingMeasurable
+public import Exploding.Rigidity.Percolation.TriadicStochasticMoment
+
+@[expose] public section
 
 /-!
 # Measurable size of the stopping partition

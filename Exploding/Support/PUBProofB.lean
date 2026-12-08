@@ -4,7 +4,11 @@ finite chemical distance, the unboundedness of the support of a non-stabilizing 
 first lit good cube: a long lit path lights a rectangle containing a whole line of a good cube
 of the infinite cluster.
 -/
-import Exploding.Support.PUBProofA
+module
+
+public import Exploding.Support.PUBProofA
+
+@[expose] public section
 
 namespace Exploding
 

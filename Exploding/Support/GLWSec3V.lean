@@ -7,7 +7,11 @@ side that contains a row of more than `(log 2n)^{5/2}` macroscopic sites; it is 
 last wave, not stabilizing, has unbounded support, whence a lit path of `glws_Pn` sites and a lit
 tile of the cluster.
 -/
-import Exploding.Support.GLWSec3U
+module
+
+public import Exploding.Support.GLWSec3U
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 

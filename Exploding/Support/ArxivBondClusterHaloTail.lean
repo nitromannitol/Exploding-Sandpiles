@@ -1,5 +1,9 @@
-import Exploding.Support.ArxivBondClusterHalo
-import Exploding.Support.ArxivBondAnimalThreshold
+module
+
+public import Exploding.Support.ArxivBondClusterHalo
+public import Exploding.Support.ArxivBondAnimalThreshold
+
+@[expose] public section
 
 /-!
 # A geometric tail for the bad-cluster halo

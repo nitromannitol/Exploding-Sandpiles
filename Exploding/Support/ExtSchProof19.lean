@@ -15,7 +15,11 @@ probability `1 - p^2` exceeds `a 1 = 1 - p`).  Isolating it makes the remaining
 probabilistic ingredient of the all-scales recursion precise.  This file does not
 claim `xsch13_Percolates`.
 -/
-import Exploding.Support.ExtSchProof18
+module
+
+public import Exploding.Support.ExtSchProof18
+
+@[expose] public section
 
 namespace Exploding
 

@@ -1,7 +1,11 @@
-import LatticeProb.Graph.Zd
-import Exploding.Support.ArxivBondCubeBoundary
-import Exploding.Support.ArxivFilledComplement
-import Exploding.Support.ExtMHProof11
+module
+
+public import LatticeProb.Graph.Zd
+public import Exploding.Support.ArxivBondCubeBoundary
+public import Exploding.Support.ArxivFilledComplement
+public import Exploding.Support.ExtMHProof11
+
+@[expose] public section
 
 /-!
 # Good connected interfaces around bad clusters

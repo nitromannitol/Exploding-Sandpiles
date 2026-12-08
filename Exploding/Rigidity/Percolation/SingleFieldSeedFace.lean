@@ -7,7 +7,11 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`, `measurable_pi_lambda`); one `haveI` becomes `have`.
 -/
-import Exploding.Rigidity.Percolation.SeedFaceHighProbability
+module
+
+public import Exploding.Rigidity.Percolation.SeedFaceHighProbability
+
+@[expose] public section
 
 /-!
 # Outward seeds in a single bond configuration

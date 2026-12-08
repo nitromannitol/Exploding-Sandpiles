@@ -9,9 +9,13 @@ the limit by convergence in probability, the extension to a continuous convex on
 function) applies.  This file states the Proposition 3.1 Kingman conjunct with only the frozen
 hypotheses.
 -/
-import Exploding.Support.LWCProof8
-import Exploding.Support.LWCLipE
-import Exploding.Support.KingmanBALip
+module
+
+public import Exploding.Support.LWCProof8
+public import Exploding.Support.LWCLipE
+public import Exploding.Support.KingmanBALip
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 open scoped BigOperators

@@ -1,5 +1,9 @@
-import Exploding.Support.ArxivBondCanonicalClusterTail
-import Exploding.Support.ExtAPProof12
+module
+
+public import Exploding.Support.ArxivBondCanonicalClusterTail
+public import Exploding.Support.ExtAPProof12
+
+@[expose] public section
 
 /-!
 # High-density chemical distance from a cluster bypass

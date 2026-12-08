@@ -7,8 +7,12 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`, `measurableSet_setOf`); one `letI` becomes `let`.
 -/
-import Exploding.Rigidity.Percolation.BondBoundaryExtinction
-import Exploding.Rigidity.Percolation.BondClosingEnergy
+module
+
+public import Exploding.Rigidity.Percolation.BondBoundaryExtinction
+public import Exploding.Rigidity.Percolation.BondClosingEnergy
+
+@[expose] public section
 
 /-!
 # Finite energy at reachable boundary contacts

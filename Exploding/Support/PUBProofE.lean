@@ -4,7 +4,11 @@ background carrying a non-stabilizing wave, an infinite cluster of good cubes wi
 linear chemical distance, the wave is positive at every site `x` by a time at most
 `K + k^d C |x| + C' (log n)^3`, for all large `n` and `|x| ≤ n`.
 -/
-import Exploding.Support.PUBProofD
+module
+
+public import Exploding.Support.PUBProofD
+
+@[expose] public section
 
 namespace Exploding
 

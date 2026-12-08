@@ -7,8 +7,12 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Percolation.TriadicLocalizationCount
-import Mathlib.MeasureTheory.OuterMeasure.Basic
+module
+
+public import Exploding.Rigidity.Percolation.TriadicLocalizationCount
+public import Mathlib.MeasureTheory.OuterMeasure.Basic
+
+@[expose] public section
 
 /-!
 # Probability of a change in a stopping partition

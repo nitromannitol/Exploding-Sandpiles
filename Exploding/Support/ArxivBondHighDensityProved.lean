@@ -1,5 +1,9 @@
-import Exploding.Support.ArxivBondHaloDistance
-import Exploding.Support.ExtAPProof12
+module
+
+public import Exploding.Support.ArxivBondHaloDistance
+public import Exploding.Support.ExtAPProof12
+
+@[expose] public section
 
 /-!
 # The high-density chemical-distance bound

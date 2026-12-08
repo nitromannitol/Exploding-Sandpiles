@@ -1,5 +1,9 @@
-import Exploding.Support.ArxivBadStarCluster
-import Exploding.Support.ArxivBondReferenceTail
+module
+
+public import Exploding.Support.ArxivBadStarCluster
+public import Exploding.Support.ArxivBondReferenceTail
+
+@[expose] public section
 
 /-!
 # Bad clusters meeting a reference set

@@ -10,8 +10,12 @@ Copyright 2026 Anthropic, PBC; licensed under the Apache License, Version 2.0 (s
 `LatticeProb.Vendor.FormalMathPercolation.*`); deprecated lemma names are replaced by their current
 names (`Set.mem_setOf`).
 -/
-import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.CriticalContinuity
-import LatticeProb.Percolation.FormalMath.Util.Linter
+module
+
+public import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.CriticalContinuity
+public import LatticeProb.Percolation.FormalMath.Util.Linter
+
+@[expose] public section
 
 /-!
 # Percolation in half-spaces and slabs of `ℤ³`

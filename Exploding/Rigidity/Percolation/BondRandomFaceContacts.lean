@@ -6,7 +6,11 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.BondFaceContactSelection
+module
+
+public import Exploding.Rigidity.Percolation.BondFaceContactSelection
+
+@[expose] public section
 
 /-!
 # Random face contacts and seed trials

@@ -19,8 +19,12 @@ chemical distance dominates `mnorm` (`xmf_mnorm_le_edist`).  Second, for a detou
 ratio `ρ < 1` a finite chemical distance is exactly `BigDistance`; the constraint
 `1 ≤ ρ` in the bound is therefore essential.
 -/
-import Exploding.Support.ExtAPProof13
-import Exploding.Support.PUBProofB
+module
+
+public import Exploding.Support.ExtAPProof13
+public import Exploding.Support.PUBProofB
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory
 open scoped Classical

@@ -4,7 +4,11 @@ d5b6dd0b0019636ea3c88ad0f7da087a6ac194c3, file `Rigidity/Percolation/TriadicStoc
 licensed under the Apache License 2.0.
 Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidity.*`).
 -/
-import Exploding.Rigidity.Percolation.TriadicStochasticBound
+module
+
+public import Exploding.Rigidity.Percolation.TriadicStochasticBound
+
+@[expose] public section
 
 /-!
 # Exponential moments of stopping-cube sizes

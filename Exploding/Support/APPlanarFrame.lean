@@ -12,8 +12,12 @@ open path from the block to the outside of its window meets the core (`frame_enc
 planar topology is that of `LQGMetric.annRect_meet` and `LQGMetric.PercAnn.ann_exit` in
 Lattice-Probability.
 -/
-import Exploding.Support.APCoarseGeometry
-import LatticeProb.LQG.Metric.Perc.AnnulusMain
+module
+
+public import Exploding.Support.APCoarseGeometry
+public import LatticeProb.LQG.Metric.Perc.AnnulusMain
+
+@[expose] public section
 
 open LatticeProb Relation LQGMetric
 

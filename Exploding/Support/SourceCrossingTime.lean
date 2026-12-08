@@ -1,4 +1,8 @@
-import Exploding.Support.ArxivCrossingTerminal
+module
+
+public import Exploding.Support.ArxivCrossingTerminal
+
+@[expose] public section
 
 /-!
 # Crossing time with terminal-one condition

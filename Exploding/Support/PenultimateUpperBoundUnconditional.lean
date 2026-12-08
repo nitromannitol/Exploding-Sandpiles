@@ -1,4 +1,8 @@
-import Exploding.Support.FiniteExplodingUnconditional
+module
+
+public import Exploding.Support.FiniteExplodingUnconditional
+
+@[expose] public section
 
 /-!
 # Upper bounds for last-wave arrival times

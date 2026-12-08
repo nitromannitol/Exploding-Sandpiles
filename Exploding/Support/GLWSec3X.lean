@@ -6,7 +6,11 @@ If the last wave is positive at `x`, `x` far from the origin, the last stretch o
 `x` to the origin is a long lit path, so a tile of `C_∞` within a polylogarithmic distance of `x` is
 lit a polylogarithmic time later.
 -/
-import Exploding.Support.GLWSec3W
+module
+
+public import Exploding.Support.GLWSec3W
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 

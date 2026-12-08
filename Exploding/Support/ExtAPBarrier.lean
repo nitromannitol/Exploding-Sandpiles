@@ -9,7 +9,11 @@ the box.  The barrier is all closed; whenever the seed is open and the box has n
 crossing in direction `i`, the barrier is nonempty; and every nearest-neighbour path in
 the box from the cluster to the positive `i`-face meets the barrier.
 -/
-import Exploding.Support.ExtBCBernoulli2
+module
+
+public import Exploding.Support.ExtBCBernoulli2
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 open scoped Classical Topology ENNReal

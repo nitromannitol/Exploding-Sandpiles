@@ -1,4 +1,8 @@
-import Exploding.Support.TimeConstantUnconditional
+module
+
+public import Exploding.Support.TimeConstantUnconditional
+
+@[expose] public section
 
 /-!
 # Limit shape of the exploding sandpile

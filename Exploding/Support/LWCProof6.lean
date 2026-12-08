@@ -6,8 +6,12 @@ function on the lattice `ℤ^d` to a continuous, convex, one-homogeneous functio
 `ℝ^d`.  This file defines the extension `lwc6_infN` and proves that it is
 nonnegative, subadditive, positively homogeneous and convex.
 -/
-import Exploding.Support.LWCProof4
-import Mathlib.Analysis.Convex.Continuous
+module
+
+public import Exploding.Support.LWCProof4
+public import Mathlib.Analysis.Convex.Continuous
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 open scoped BigOperators

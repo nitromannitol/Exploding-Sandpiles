@@ -6,8 +6,12 @@ The paper displays the inequality for `t ≥ 1`.  Its proof starts at `t = 0`, w
 bound also holds.  The exterior clause follows from the inequality, because the
 penultimate wave vanishes outside the penultimate cluster.
 -/
-import Exploding.Support.Vocab
-import Exploding.Support.Wave
+module
+
+public import Exploding.Support.Vocab
+public import Exploding.Support.Wave
+
+@[expose] public section
 
 namespace Exploding
 

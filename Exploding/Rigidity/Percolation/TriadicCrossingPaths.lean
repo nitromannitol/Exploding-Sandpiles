@@ -7,8 +7,12 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.Support.LatticeBond.*`); the namespace `LatticeProb.Percolation` of that model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.CrossingRootCoalescence
-import Mathlib.Combinatorics.SimpleGraph.Walk.Traversal
+module
+
+public import Exploding.Rigidity.Percolation.CrossingRootCoalescence
+public import Mathlib.Combinatorics.SimpleGraph.Walk.Traversal
+
+@[expose] public section
 
 /-!
 # Crossing paths and crossing components

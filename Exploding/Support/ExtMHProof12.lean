@@ -4,7 +4,11 @@ already rules out infinite `*`-connected all-closed clusters; the remaining uniq
 statement (Burton–Keane) is isolated as `xmh8_UniqueOpen`, and the unconditional reduction of
 the bound to it and the two localisation/isoperimetry claims is recorded.
 -/
-import Exploding.Support.ExtMHProof11
+module
+
+public import Exploding.Support.ExtMHProof11
+
+@[expose] public section
 
 namespace Exploding
 

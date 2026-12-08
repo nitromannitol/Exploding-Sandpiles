@@ -1,4 +1,8 @@
-import Exploding.Support.ExtAPProof
+module
+
+public import Exploding.Support.ExtAPProof
+
+@[expose] public section
 
 /-!
 # Finite cube enlargements

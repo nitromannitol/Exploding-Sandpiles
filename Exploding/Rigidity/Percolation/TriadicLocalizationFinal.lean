@@ -6,8 +6,12 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.TriadicLocalizationUniform
-import Exploding.Rigidity.Percolation.TriadicInteriorEmpty
+module
+
+public import Exploding.Rigidity.Percolation.TriadicLocalizationUniform
+public import Exploding.Rigidity.Percolation.TriadicInteriorEmpty
+
+@[expose] public section
 
 /-!
 # Localization with finite uniform constants

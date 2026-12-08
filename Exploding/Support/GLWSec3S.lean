@@ -10,7 +10,11 @@ only.  The proof finds, by the hole estimate on two rows of macroscopic sites, p
 walks of `C_∞` to it and from it to the other; the second walk contains a path of distinct sites
 whose bounding rectangle covers the target, which is lit by path-filling.
 -/
-import Exploding.Support.GLWSec3R
+module
+
+public import Exploding.Support.GLWSec3R
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 

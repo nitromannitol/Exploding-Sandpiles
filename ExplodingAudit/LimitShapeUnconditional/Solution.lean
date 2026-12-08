@@ -1,5 +1,9 @@
-import Exploding.Support.LimitShapeUnconditional
-import ExplodingAudit.LimitShapeUnconditional.SolutionBasic
+module
+
+public import Exploding.Support.LimitShapeUnconditional
+public import ExplodingAudit.LimitShapeUnconditional.SolutionBasic
+
+@[expose] public section
 
 /-!
 # Limit shape: comparator solution

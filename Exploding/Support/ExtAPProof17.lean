@@ -13,7 +13,11 @@ the infinite-cluster case cannot be reached by a fixed-length Peierls count.
 The good-crossing event is monotone in the configuration, matching
 `xap15_openCrosses_mono`.
 -/
-import Exploding.Support.ExtAPProof16
+module
+
+public import Exploding.Support.ExtAPProof16
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 open scoped Classical Topology

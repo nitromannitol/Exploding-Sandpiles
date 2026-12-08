@@ -8,8 +8,12 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Percolation.TriadicInfluenceCount
-import Mathlib.MeasureTheory.OuterMeasure.Basic
+module
+
+public import Exploding.Rigidity.Percolation.TriadicInfluenceCount
+public import Mathlib.MeasureTheory.OuterMeasure.Basic
+
+@[expose] public section
 
 /-!
 # Probability bounds for stable cubes

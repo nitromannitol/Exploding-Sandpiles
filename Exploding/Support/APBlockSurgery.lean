@@ -14,8 +14,12 @@ star-steps and contains the blocks of its endpoints.  This is the block form of
 chemical distance for supercritical Bernoulli percolation*, Ann. Probab. 24 (1996),
 Proposition 3.1).
 -/
-import Exploding.Support.APCoarseGeometry
-import Exploding.Support.APPredicateHalo
+module
+
+public import Exploding.Support.APCoarseGeometry
+public import Exploding.Support.APPredicateHalo
+
+@[expose] public section
 
 open LatticeProb Relation
 

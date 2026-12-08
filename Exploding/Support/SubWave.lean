@@ -7,11 +7,15 @@ starts at `1` on the frozen set and at `0` off it, the background is at most the
 frozen sandpile, and the wave is at most `1` on the inner boundary of the frozen
 set.
 -/
-import Exploding.Support.SubNbr
-import Exploding.Support.SubArithPos
-import Exploding.Support.SubArithNeg
-import Exploding.Support.SubFodo
-import Exploding.Support.SubFConf
+module
+
+public import Exploding.Support.SubNbr
+public import Exploding.Support.SubArithPos
+public import Exploding.Support.SubArithNeg
+public import Exploding.Support.SubFodo
+public import Exploding.Support.SubFConf
+
+@[expose] public section
 
 set_option linter.unusedVariables false
 

@@ -7,7 +7,11 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Finset.prod_le_prod'`).
 -/
-import Exploding.Rigidity.Percolation.TriadicGoodIndependence
+module
+
+public import Exploding.Rigidity.Percolation.TriadicGoodIndependence
+
+@[expose] public section
 
 /-!
 # Joint independence of separated cube events

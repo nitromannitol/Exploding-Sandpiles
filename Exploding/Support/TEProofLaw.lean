@@ -3,8 +3,12 @@ Stationarity, finite range of dependence and ergodicity of an i.i.d. product law
 `ℤ^d`, in the form of Hypotheses of Section 5 of `paper/corrected-arxiv/exploding-corrected-arxiv.tex`, and the
 zero-one law for translation-invariant events.
 -/
-import Exploding.Support.Hypotheses
-import LatticeProb.Prob.ProductMeasuresAndResampling.Translation
+module
+
+public import Exploding.Support.Hypotheses
+public import LatticeProb.Prob.ProductMeasuresAndResampling.Translation
+
+@[expose] public section
 
 namespace Exploding
 

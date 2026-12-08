@@ -10,8 +10,12 @@ This file fixes the vocabulary and proves the elementary consequences of minimal
 substantive combinatorial input of the star-duality, that a minimal cut is `*`-connected, is
 recorded as `xmc_MinCutStarConnected`.
 -/
-import Exploding.Support.ExtBCBernoulli2
-import Exploding.Support.ExtMHBase
+module
+
+public import Exploding.Support.ExtBCBernoulli2
+public import Exploding.Support.ExtMHBase
+
+@[expose] public section
 
 open Exploding LatticeProb Relation
 open scoped Classical

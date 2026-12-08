@@ -1,4 +1,8 @@
-import Exploding.Support.ArxivBondAnimalGeometric
+module
+
+public import Exploding.Support.ArxivBondAnimalGeometric
+
+@[expose] public section
 
 /-!
 # High-density threshold for the connected-set tail

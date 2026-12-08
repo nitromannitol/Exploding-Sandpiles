@@ -7,7 +7,11 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`, `if_neg`).
 -/
-import Exploding.Rigidity.Percolation.Bootstrap.Geometry
+module
+
+public import Exploding.Rigidity.Percolation.Bootstrap.Geometry
+
+@[expose] public section
 
 /-!
 # Left seeds reach the anchors of the subregions

@@ -10,7 +10,11 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 longer applies, is replaced by a rewrite with `Finset.mem_coe`, `hF` and `Finset.mem_filter` before
 the `simp only`.
 -/
-import Exploding.Rigidity.Percolation.Blocks.SlabBlocks
+module
+
+public import Exploding.Rigidity.Percolation.Blocks.SlabBlocks
+
+@[expose] public section
 
 /-!
 # Two-point connections in slab boxes

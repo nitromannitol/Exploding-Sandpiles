@@ -7,8 +7,12 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.Support.LatticeBond.*`); the namespace `LatticeProb.Percolation` of that model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.TriadicLocalizationWitness
-import Exploding.Rigidity.Percolation.TriadicInfluenceBounds
+module
+
+public import Exploding.Rigidity.Percolation.TriadicLocalizationWitness
+public import Exploding.Rigidity.Percolation.TriadicInfluenceBounds
+
+@[expose] public section
 
 /-!
 # Geometry of stopping partition localization

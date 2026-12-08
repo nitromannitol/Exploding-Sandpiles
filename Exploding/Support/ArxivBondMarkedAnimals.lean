@@ -1,5 +1,9 @@
-import Exploding.Support.ExtAPProof6
-import Exploding.Support.ExtMHCount
+module
+
+public import Exploding.Support.ExtAPProof6
+public import Exploding.Support.ExtMHCount
+
+@[expose] public section
 
 /-!
 # Star-animals with marked bad cubes

@@ -6,7 +6,11 @@ The last wave lights a tile `j*` of the cluster at a finite time `τ0` (`glws_fi
 the penultimate cluster of every `x ∈ [-n,n]^d` is lit within `A |j* - ν(x)| + B Z^d` more steps
 (`glws_cluster_lit`), which is at most `A |x| + (log n)^γ` for `n` large.
 -/
-import Exploding.Support.GLWSec3Z
+module
+
+public import Exploding.Support.GLWSec3Z
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 

@@ -15,7 +15,11 @@ The proof is the paper's simultaneous induction on `t`, in two layers.
 * `assp_incl` carries `eq:induction1` (`R_t ⊆ R̃_t`), using only the one-step Lipschitz bound of
   the first layer at the previous time.
 -/
-import Exploding.Support.ASProof
+module
+
+public import Exploding.Support.ASProof
+
+@[expose] public section
 
 open Exploding LatticeProb
 

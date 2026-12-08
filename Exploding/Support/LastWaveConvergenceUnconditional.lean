@@ -1,4 +1,8 @@
-import Exploding.Support.LastWaveInputsUnconditional
+module
+
+public import Exploding.Support.LastWaveInputsUnconditional
+
+@[expose] public section
 
 /-!
 # Convergence of last-wave arrival times

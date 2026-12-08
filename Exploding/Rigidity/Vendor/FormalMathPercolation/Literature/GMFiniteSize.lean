@@ -11,11 +11,15 @@ Copyright 2026 Anthropic, PBC; licensed under the Apache License, Version 2.0 (s
 `LatticeProb.Vendor.FormalMathPercolation.*`); deprecated lemma names are replaced by their current
 names (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.HalfSpaceBrickSymmetry
-import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.SeedLemma
-import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.UniformPercolation
-import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.UniquenessZone
-import LatticeProb.Percolation.FormalMath.Util.Linter
+module
+
+public import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.HalfSpaceBrickSymmetry
+public import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.SeedLemma
+public import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.UniformPercolation
+public import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.UniquenessZone
+public import LatticeProb.Percolation.FormalMath.Util.Linter
+
+@[expose] public section
 
 /-!
 # The finite-size criterion of the Grimmett–Marstrand renormalisation, Martineau–Tassion form

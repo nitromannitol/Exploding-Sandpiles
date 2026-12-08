@@ -10,11 +10,15 @@ Copyright 2026 Anthropic, PBC; licensed under the Apache License, Version 2.0 (s
 (the modules that Lattice-Probability also copies are imported from its copies
 `LatticeProb.Vendor.FormalMathPercolation.*`).
 -/
-import LatticeProb.Percolation.FormalMath.Literature.ConstrainedClusters
-import LatticeProb.Percolation.FormalMath.Literature.FiniteEnergy
-import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.HalfSpaceBGN
-import LatticeProb.Percolation.FormalMath.Literature.ZeroOneLaw
-import LatticeProb.Percolation.FormalMath.Util.Linter
+module
+
+public import LatticeProb.Percolation.FormalMath.Literature.ConstrainedClusters
+public import LatticeProb.Percolation.FormalMath.Literature.FiniteEnergy
+public import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.HalfSpaceBGN
+public import LatticeProb.Percolation.FormalMath.Literature.ZeroOneLaw
+public import LatticeProb.Percolation.FormalMath.Util.Linter
+
+@[expose] public section
 
 /-!
 # A constrained open cluster stays inside a region closed under open steps (from the slab step (7.41) of Grimmett's Lemma (7.36))

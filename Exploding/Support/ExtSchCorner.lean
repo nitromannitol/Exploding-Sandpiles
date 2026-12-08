@@ -5,7 +5,11 @@ chosen faces has all `d` neighbours one step nearer the selected corner inside t
 the toppling follows by induction on the distance to that corner.  This is the box version of the
 corner growth of the cube.
 -/
-import Exploding.Support.ExtSchBox
+module
+
+public import Exploding.Support.ExtSchBox
+
+@[expose] public section
 
 namespace Exploding
 

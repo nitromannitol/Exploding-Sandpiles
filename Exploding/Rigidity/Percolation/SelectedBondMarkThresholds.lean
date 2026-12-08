@@ -6,7 +6,11 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`; one `haveI` becomes `have`.
 -/
-import Exploding.Rigidity.Percolation.BondMarkIndependence
+module
+
+public import Exploding.Rigidity.Percolation.BondMarkIndependence
+
+@[expose] public section
 
 /-!
 # Thresholds on exterior-selected bonds

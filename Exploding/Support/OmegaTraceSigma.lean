@@ -12,7 +12,11 @@ translations `(T_y η)(z) = η (y + z)` of the source act on `Ω`, and their ima
 are compatible with the ambient translations on the traces. The invariant measurable events
 of `Ω` correspond to the invariant measurable subsets of `Ω` of the ambient σ-field.
 -/
-import Exploding.Support.Hypotheses
+module
+
+public import Exploding.Support.Hypotheses
+
+@[expose] public section
 
 namespace Exploding
 

@@ -7,7 +7,11 @@ The finiteness of `as_tildeP η` is assumed only for the backgrounds `η` that s
 `2d - 2 ≤ η ≤ 2d - 1` and are not robust, which are the hypotheses available where it is
 consumed.
 -/
-import Exploding.Support.ASProof
+module
+
+public import Exploding.Support.ASProof
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory
 

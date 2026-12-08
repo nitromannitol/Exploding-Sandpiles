@@ -4,8 +4,12 @@ Probabilistic tools for the background `η` with `η(x) = 2d` with probability `
 independence of such events on disjoint sets, the probability that a finite set of sites is
 fully occupied, and the fact that the background is almost surely at least `d`.
 -/
-import Exploding.Support.ExtSchTop
-import Exploding.Support.ReductionShift
+module
+
+public import Exploding.Support.ExtSchTop
+public import Exploding.Support.ReductionShift
+
+@[expose] public section
 
 namespace Exploding
 

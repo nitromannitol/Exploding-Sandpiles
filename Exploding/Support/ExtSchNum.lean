@@ -4,7 +4,11 @@ faster than any polynomial is summable with a tail below `1/(2k)` from some inde
 bound `(1 - π)^N + N k Σ g`, with `N` the number of blocks of side `⌊√s⌋ + 1` in a box of side
 `s`, again decays faster than any polynomial.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 namespace Exploding
 

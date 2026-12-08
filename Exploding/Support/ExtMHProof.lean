@@ -4,7 +4,11 @@ sites is entirely closed, and the union bound over a family of such sets.  These
 elementary probabilistic inputs of the finite-cluster expansion on the holes of the infinite
 cluster of site percolation.
 -/
-import Exploding.Support.ExtMHBase
+module
+
+public import Exploding.Support.ExtMHBase
+
+@[expose] public section
 
 namespace Exploding
 

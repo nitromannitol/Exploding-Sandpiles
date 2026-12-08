@@ -5,7 +5,11 @@ whole box is.  The faces selected by the missing half-box lie in other half-boxe
 toppled, and the corner growth of the box finishes.  The half-boxes of a near-cube box of size
 `s` are near-cubes of size `s / 2`.
 -/
-import Exploding.Support.ExtSchCorner
+module
+
+public import Exploding.Support.ExtSchCorner
+
+@[expose] public section
 
 namespace Exploding
 

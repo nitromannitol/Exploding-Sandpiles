@@ -1,4 +1,8 @@
-import Exploding.Support.ArxivBondAnimalExtraction
+module
+
+public import Exploding.Support.ArxivBondAnimalExtraction
+
+@[expose] public section
 
 /-!
 # Geometric tail for connected sets with few good cubes

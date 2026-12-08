@@ -13,7 +13,11 @@ that the push-forward of a probability measure `Q` is explosive exactly when `Q`
 event probability one. Nothing here adds a hypothesis: every statement is about `podo`,
 `Stabilizable`, `Robust`, `Explosive`, `ExplosiveLaw` and `InOmega` as they are defined.
 -/
-import Exploding.Support.Hypotheses
+module
+
+public import Exploding.Support.Hypotheses
+
+@[expose] public section
 
 namespace Exploding
 

@@ -8,7 +8,11 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Percolation.TriadicWellConnectedGeometry
+module
+
+public import Exploding.Rigidity.Percolation.TriadicWellConnectedGeometry
+
+@[expose] public section
 
 /-!
 # Locality of well-connectedness

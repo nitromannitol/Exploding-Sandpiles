@@ -6,11 +6,15 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Proofs.Percolation.ClusterComparison
-import Exploding.Rigidity.Percolation.BondContactSymmetry
-import Exploding.Rigidity.Percolation.BondMarkSymmetry
-import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.GMFiniteSize
-import Exploding.Rigidity.External.WellConnected
+module
+
+public import Exploding.Rigidity.Proofs.Percolation.ClusterComparison
+public import Exploding.Rigidity.Percolation.BondContactSymmetry
+public import Exploding.Rigidity.Percolation.BondMarkSymmetry
+public import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.GMFiniteSize
+public import Exploding.Rigidity.External.WellConnected
+
+@[expose] public section
 
 /-!
 # Lattice bond configurations and edge-set configurations

@@ -8,7 +8,11 @@ Changes: the namespace `LatticeProb.Percolation` is renamed `Exploding.LatticeBo
 `Exploding.Support.LatticeBond.*`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`).
 -/
-import Exploding.Support.LatticeBond.UniqueCluster
+module
+
+public import Exploding.Support.LatticeBond.UniqueCluster
+
+@[expose] public section
 
 /-!
 # The measurable unique infinite component event

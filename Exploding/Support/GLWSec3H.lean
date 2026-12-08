@@ -4,7 +4,11 @@ Proposition 5.1 of the paper (generalized last wave), the Section-3 assembly, pa
 theorem and the closeness of the two arrival times (`glws_Close`); and the Section-3 statement
 `glws_Section3` from the stronger local bound of `glw2_LipschitzLocal`.
 -/
-import Exploding.Support.GLWSec3G
+module
+
+public import Exploding.Support.GLWSec3G
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 open scoped Classical

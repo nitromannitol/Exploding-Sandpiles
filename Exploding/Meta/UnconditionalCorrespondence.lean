@@ -1,4 +1,8 @@
-import Exploding
+module
+
+public import Exploding
+
+@[expose] public section
 
 /-!
 # Correspondence of chemical-distance-free results

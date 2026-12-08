@@ -4,8 +4,12 @@ odometer `redOdoUp` of the reduction: both are nonnegative, bounded by one on
 the sites that matter, monotone in time, and absorbing at one.  These are the
 facts the layer induction of Proposition 7.5 consumes.
 -/
-import Exploding.Support.SubSpanBridge
-import Exploding.Support.SubLayer
+module
+
+public import Exploding.Support.SubSpanBridge
+public import Exploding.Support.SubLayer
+
+@[expose] public section
 
 namespace Exploding
 

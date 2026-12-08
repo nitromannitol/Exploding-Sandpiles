@@ -10,9 +10,13 @@ Copyright 2026 Anthropic, PBC; licensed under the Apache License, Version 2.0 (s
 (the modules that Lattice-Probability also copies are imported from its copies
 `LatticeProb.Vendor.FormalMathPercolation.*`).
 -/
-import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.HalfSpaceBrickUp
-import LatticeProb.Percolation.FormalMath.Literature.InequalitiesProofs
-import LatticeProb.Percolation.FormalMath.Util.Linter
+module
+
+public import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.HalfSpaceBrickUp
+public import LatticeProb.Percolation.FormalMath.Literature.InequalitiesProofs
+public import LatticeProb.Percolation.FormalMath.Util.Linter
+
+@[expose] public section
 
 /-!
 # Seeds on the top and sides of the brick: (7.39), (7.48)–(7.50) of Lemma (7.36)

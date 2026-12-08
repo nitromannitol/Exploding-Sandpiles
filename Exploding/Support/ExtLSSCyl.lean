@@ -5,8 +5,12 @@ contains the set, shrinks as the coordinate set grows, is increasing when the se
 depends only on the coordinates in the finite set, and, for a closed set, the hulls
 over all finite coordinate sets intersect to the set itself.
 -/
-import Mathlib
-import Exploding.Support.Percolation
+module
+
+public import Mathlib
+public import Exploding.Support.Percolation
+
+@[expose] public section
 
 open MeasureTheory Set Filter
 open scoped Topology

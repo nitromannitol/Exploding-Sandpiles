@@ -8,8 +8,12 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Percolation.SlabTransverseCrossing
-import Exploding.Rigidity.Percolation.SelectedPathSegment
+module
+
+public import Exploding.Rigidity.Percolation.SlabTransverseCrossing
+public import Exploding.Rigidity.Percolation.SelectedPathSegment
+
+@[expose] public section
 
 /-!
 # Paths escaping past a crossing component

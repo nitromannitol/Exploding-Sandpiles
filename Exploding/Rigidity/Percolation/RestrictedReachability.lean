@@ -8,8 +8,12 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.setOf_and`, `Set.setOf_exists`, `measurableSet_setOf`).
 -/
-import Exploding.Rigidity.External.WellConnected
-import Exploding.Support.LatticeBond.InfiniteEvent
+module
+
+public import Exploding.Rigidity.External.WellConnected
+public import Exploding.Support.LatticeBond.InfiniteEvent
+
+@[expose] public section
 
 /-!
 # Connectivity inside a vertex region

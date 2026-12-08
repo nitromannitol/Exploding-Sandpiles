@@ -3,7 +3,11 @@ The combinatorics of the Peierls estimate of Proposition 7.1: `*`-paths of the s
 lattice are few, and a finite set of lattice points contains a proportional subset of
 pairwise far-apart points.
 -/
-import Exploding.Support.ECProofStar
+module
+
+public import Exploding.Support.ECProofStar
+
+@[expose] public section
 
 namespace Exploding
 

@@ -6,8 +6,12 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.CubeFaceContactAbundance
-import Exploding.Rigidity.Proofs.Percolation.SupercriticalUniqueness
+module
+
+public import Exploding.Rigidity.Percolation.CubeFaceContactAbundance
+public import Exploding.Rigidity.Proofs.Percolation.SupercriticalUniqueness
+
+@[expose] public section
 
 /-!
 # Infinite clusters meeting large seeds

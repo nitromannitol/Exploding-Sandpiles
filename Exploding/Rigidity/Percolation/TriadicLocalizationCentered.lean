@@ -8,8 +8,12 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Percolation.TriadicLocalizationGeometry
-import Exploding.Rigidity.Percolation.TriadicStoppingMeasurable
+module
+
+public import Exploding.Rigidity.Percolation.TriadicLocalizationGeometry
+public import Exploding.Rigidity.Percolation.TriadicStoppingMeasurable
+
+@[expose] public section
 
 /-!
 # Centered support for localized stopping partitions

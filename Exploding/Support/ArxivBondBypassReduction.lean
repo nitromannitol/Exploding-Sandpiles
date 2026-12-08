@@ -1,5 +1,9 @@
-import Exploding.Support.ArxivBondHighDensityAssembly
-import Exploding.Support.ArxivBondEnlargementDistance
+module
+
+public import Exploding.Support.ArxivBondHighDensityAssembly
+public import Exploding.Support.ArxivBondEnlargementDistance
+
+@[expose] public section
 
 /-!
 # The confined-walk reduction for the cluster bypass

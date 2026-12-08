@@ -12,10 +12,14 @@ Copyright 2026 Anthropic, PBC; licensed under the Apache License, Version 2.0 (s
 names (`Set.mem_setOf_eq`); a step `simp only [bernoulliMeasure_def]` is added after
 `setBernoulli_apply'`, which now leaves the Bernoulli measure folded.
 -/
-import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.HalfSpace
-import LatticeProb.Percolation.FormalMath.Literature.PercolationEvents
-import LatticeProb.Percolation.FormalMath.Literature.SubgraphMonotonicity
-import LatticeProb.Percolation.FormalMath.Util.Linter
+module
+
+public import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.HalfSpace
+public import LatticeProb.Percolation.FormalMath.Literature.PercolationEvents
+public import LatticeProb.Percolation.FormalMath.Literature.SubgraphMonotonicity
+public import LatticeProb.Percolation.FormalMath.Util.Linter
+
+@[expose] public section
 
 /-!
 # The Barsky–Grimmett–Newman block argument for `θ_ℍ(p_c) = 0` (Grimmett 1999, §7.3)

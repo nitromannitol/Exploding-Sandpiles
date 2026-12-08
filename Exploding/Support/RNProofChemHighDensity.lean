@@ -1,5 +1,9 @@
-import Exploding.Support.RNProofChem
-import Exploding.Support.ExtAPProof12
+module
+
+public import Exploding.Support.RNProofChem
+public import Exploding.Support.ExtAPProof12
+
+@[expose] public section
 
 /-!
 # High-density chemical distance

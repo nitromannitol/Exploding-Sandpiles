@@ -13,7 +13,11 @@ Grimmett and Marstrand (*The supercritical phase of percolation is well behaved*
 Lond. A 430 (1990)).  It transfers to the bond model of this repository at every density above
 `bondCritical d` (`slabConnectivity_of_latticeBond`).
 -/
-import Exploding.Support.APLatticeBondBridge
+module
+
+public import Exploding.Support.APLatticeBondBridge
+
+@[expose] public section
 
 open LatticeProb MeasureTheory
 

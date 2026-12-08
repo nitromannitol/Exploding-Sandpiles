@@ -6,9 +6,13 @@ Changes: the namespace `LatticeProb.Percolation` is renamed `Exploding.LatticeBo
 `LatticeProb`; the import of `LatticeProb.Prob.Percolation.LatticeBondGraph` is its copy
 `Exploding.Support.LatticeBond.Graph`.
 -/
-import Exploding.Support.LatticeBond.Graph
-import Mathlib.Probability.Independence.InfinitePi
-import Mathlib.Probability.Distributions.Bernoulli
+module
+
+public import Exploding.Support.LatticeBond.Graph
+public import Mathlib.Probability.Independence.InfinitePi
+public import Mathlib.Probability.Distributions.Bernoulli
+
+@[expose] public section
 
 /-!
 # Canonical Bernoulli bond law

@@ -8,8 +8,12 @@ Changes: the namespace `LatticeProb.Percolation` is renamed `Exploding.LatticeBo
 `Exploding.Support.LatticeBond.*`; the deprecated `measurable_pi_lambda _` is replaced by
 `Measurable.of_eval`.
 -/
-import Exploding.Support.LatticeBond.Translation
-import Exploding.Support.LatticeBond.Probability
+module
+
+public import Exploding.Support.LatticeBond.Translation
+public import Exploding.Support.LatticeBond.Probability
+
+@[expose] public section
 
 /-!
 # Translation invariance of the canonical Bernoulli bond law

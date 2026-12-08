@@ -1,5 +1,9 @@
-import Exploding.External.AntalPisztora
-import Exploding.Support.APGrimmettMarstrand
+module
+
+public import Exploding.External.AntalPisztora
+public import Exploding.Support.APGrimmettMarstrand
+
+@[expose] public section
 
 /-!
 # The theorem of Antal and Pisztora, proved

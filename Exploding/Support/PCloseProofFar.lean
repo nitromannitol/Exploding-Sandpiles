@@ -5,8 +5,12 @@ after polynomially many further steps.  This combines the first fired good cube
 (`pclose_first_cube`) with the spreading step (`pclose_spread`), and bounds the total
 time by a power of the scale `Z`.
 -/
-import Exploding.Support.PCloseProofFirst
-import Exploding.Support.PCloseProofSpread
+module
+
+public import Exploding.Support.PCloseProofFirst
+public import Exploding.Support.PCloseProofSpread
+
+@[expose] public section
 
 namespace Exploding
 

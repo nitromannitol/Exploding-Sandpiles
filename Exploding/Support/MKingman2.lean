@@ -10,8 +10,12 @@ convergence along every `n` uses the second bound of `eq:generalized_lipschitz`
 (a Lipschitz transfer).  This file supplies the induced-map infrastructure on
 which that route rests, including the induced cocycle.
 -/
-import Exploding.Support.MKingman
-import Mathlib.Dynamics.Ergodic.Conservative
+module
+
+public import Exploding.Support.MKingman
+public import Mathlib.Dynamics.Ergodic.Conservative
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter ProbabilityTheory
 

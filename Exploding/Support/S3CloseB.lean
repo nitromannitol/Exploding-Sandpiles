@@ -10,11 +10,15 @@ cluster of Proposition 2.2 (`rn_core`); the Liggett-Schonmann-Stacey domination 
 `X` dominate Bernoulli site percolation of density `ρ` once `δ` is small enough, and the Strassen
 coupling puts a configuration of the cluster below `X` almost surely.
 -/
-import Exploding.Support.S3CloseA
-import Exploding.Support.RNProofGood
-import Exploding.Support.RNProofPeierls
-import Exploding.Support.RNProofStrassen
-import Exploding.Support.RNProofCore
+module
+
+public import Exploding.Support.S3CloseA
+public import Exploding.Support.RNProofGood
+public import Exploding.Support.RNProofPeierls
+public import Exploding.Support.RNProofStrassen
+public import Exploding.Support.RNProofCore
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter ProbabilityTheory
 open scoped Classical

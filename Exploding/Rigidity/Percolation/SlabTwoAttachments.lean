@@ -7,7 +7,11 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.Support.LatticeBond.*`); the namespace `LatticeProb.Percolation` of that model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.SlabAttachmentGeometry
+module
+
+public import Exploding.Rigidity.Percolation.SlabAttachmentGeometry
+
+@[expose] public section
 
 /-!
 # Joining explored components through a fresh slab

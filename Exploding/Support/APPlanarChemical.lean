@@ -9,7 +9,11 @@ transpose, so a frame is bad with probability at most four times the probability
 renormalization step `chemicalDistance_of_blockScheme` applied to the frame scheme gives the
 bound (`antalPisztora_dim_two`).
 -/
-import Exploding.Support.APPlanarScheme
+module
+
+public import Exploding.Support.APPlanarScheme
+
+@[expose] public section
 
 open LatticeProb LQGMetric MeasureTheory Filter Topology
 open scoped ENNReal

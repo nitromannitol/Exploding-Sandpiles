@@ -1,5 +1,9 @@
-import Exploding.External.FeyLevinePeresRadius
-import LatticeProb.Sandpile.FeyLevinePeresRadiusProved
+module
+
+public import Exploding.External.FeyLevinePeresRadius
+public import LatticeProb.Sandpile.FeyLevinePeresRadiusProved
+
+@[expose] public section
 
 /-!
 # The radius bound of Fey, Levine and Peres, proved

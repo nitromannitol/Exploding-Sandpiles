@@ -4,7 +4,11 @@ product measure of a finite set is the sum of the weights of its elements.  This
 is the building block for the finite-coordinate domination step of the
 bounded-degree theorem.
 -/
-import Exploding.Support.ExtLSSProofThin
+module
+
+public import Exploding.Support.ExtLSSProofThin
+
+@[expose] public section
 
 open MeasureTheory ProbabilityTheory
 

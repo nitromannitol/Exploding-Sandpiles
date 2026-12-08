@@ -28,7 +28,11 @@ configuration whose only open bonds form the detour
 `0 → (1,0) → (2,0)` has distance `2 < 3` and does not.  Hence the renormalisation
 is genuinely needed.
 -/
-import Exploding.Support.ExtAPBridge
+module
+
+public import Exploding.Support.ExtAPBridge
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 open scoped Classical Topology

@@ -6,7 +6,11 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.Bootstrap.Scales
+module
+
+public import Exploding.Rigidity.Percolation.Bootstrap.Scales
+
+@[expose] public section
 
 /-!
 # The bootstrap recursion

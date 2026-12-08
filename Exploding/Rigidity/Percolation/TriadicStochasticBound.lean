@@ -7,8 +7,12 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 `LatticeProb.Percolation` of the Lattice-Probability bond model becomes `Exploding.LatticeBond`;
 deprecated lemma names are replaced by their current names (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Percolation.TriadicSideLengthTail
-import Exploding.Support.StochasticO
+module
+
+public import Exploding.Rigidity.Percolation.TriadicSideLengthTail
+public import Exploding.Support.StochasticO
+
+@[expose] public section
 
 /-!
 # Stochastic bounds from triadic tails

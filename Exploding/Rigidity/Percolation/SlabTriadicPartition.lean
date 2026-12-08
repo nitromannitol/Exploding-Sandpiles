@@ -6,8 +6,12 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.SlabTriadicOverlap
-import Exploding.Rigidity.Percolation.TriadicLargeScaleDecay
+module
+
+public import Exploding.Rigidity.Percolation.SlabTriadicOverlap
+public import Exploding.Rigidity.Percolation.TriadicLargeScaleDecay
+
+@[expose] public section
 
 /-!
 # Triadic partitions from slab connectivity

@@ -8,7 +8,11 @@ disjoint blocks is fully occupied is the product of the per-block probabilities
 `p ^ |block|`.  These are the inputs of the block-cover estimate
 `xsch3_PercolationBound`.
 -/
-import Exploding.Support.ExtSchProof3
+module
+
+public import Exploding.Support.ExtSchProof3
+
+@[expose] public section
 
 namespace Exploding
 

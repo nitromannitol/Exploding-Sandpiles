@@ -4,10 +4,14 @@ the box `[-n, n]^d`, produces the enlarged Peierls bad event.  The inner boundar
 is a `*`-connected all-closed set, it has at least `xmh4_m n` sites because the hole has at
 most `|∂B|^2` sites, and it lies within sup-distance `|∂B|` of the point of the box.
 -/
-import Exploding.Support.ExtMHPeierls
-import Exploding.Support.ExtMHGeom
-import Exploding.Support.ExtMHNumeric
-import Exploding.Support.ExtMHProof12
+module
+
+public import Exploding.Support.ExtMHPeierls
+public import Exploding.Support.ExtMHGeom
+public import Exploding.Support.ExtMHNumeric
+public import Exploding.Support.ExtMHProof12
+
+@[expose] public section
 
 namespace Exploding
 

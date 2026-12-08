@@ -5,7 +5,11 @@ the box-crossing vocabulary of Section 7.
 `B_k` is the rectangular box of side lengths `k : Fin d → ℕ`; `rboxShift k j` is
 the tile `B_k + j·k` of the tiling of `ℤ^d` by translates of `B_k`.
 -/
-import Exploding.Support.Vocab
+module
+
+public import Exploding.Support.Vocab
+
+@[expose] public section
 
 namespace Exploding
 

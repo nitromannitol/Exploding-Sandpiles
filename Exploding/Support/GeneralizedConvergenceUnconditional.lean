@@ -1,4 +1,8 @@
-import Exploding.Support.GeneralizedLastWaveUnconditional
+module
+
+public import Exploding.Support.GeneralizedLastWaveUnconditional
+
+@[expose] public section
 
 /-!
 # Generalized convergence of arrival times

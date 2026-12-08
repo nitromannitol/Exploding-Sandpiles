@@ -8,7 +8,11 @@ product σ-field on `Site d → ℤ` is not formalized in this file. `OmegaErgod
 the measurable sets `E ⊆ Ω` of the ambient product σ-field. Under
 `hsupp : ∀ᵐ η ∂P, InOmega d ηmin η` it is equivalent to `MeasurableErgodicOn`.
 -/
-import Exploding.Support.Hypotheses
+module
+
+public import Exploding.Support.Hypotheses
+
+@[expose] public section
 
 namespace Exploding
 

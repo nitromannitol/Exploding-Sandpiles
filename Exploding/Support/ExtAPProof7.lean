@@ -6,8 +6,12 @@ traversal of a spanning tree).  Applied to the king graph on a finite
 `*`-connected sets of size `s`, which feeds the finite-cluster case of the Peierls
 estimate.
 -/
-import Exploding.Support.ExtAPProof6
-import Mathlib.Combinatorics.SimpleGraph.Acyclic
+module
+
+public import Exploding.Support.ExtAPProof6
+public import Mathlib.Combinatorics.SimpleGraph.Acyclic
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory
 open scoped Classical

@@ -14,7 +14,11 @@ bounds it supplies the ingredients of the finite-subcover upgrade, whose last st
 of the single open conjunction in `Exploding/Frozen/LastWaveConvergence.lean`.  All
 declarations are `lwc2_`-prefixed.
 -/
-import Exploding.Support.LWCProof
+module
+
+public import Exploding.Support.LWCProof
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 

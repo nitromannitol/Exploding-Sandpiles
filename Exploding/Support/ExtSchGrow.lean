@@ -4,8 +4,12 @@ schedule lies next to the current box in a direction of `J` and is spanned along
 directions, so by growth by a layer (`xsb_grow_up`, `xsb_grow_down`) every box of the schedule is
 toppled inside `B`; the last box is the target.
 -/
-import Exploding.Support.ExtSchSchedGeom
-import Exploding.Support.ExtSchSchedLayer
+module
+
+public import Exploding.Support.ExtSchSchedGeom
+public import Exploding.Support.ExtSchSchedLayer
+
+@[expose] public section
 
 namespace Exploding
 

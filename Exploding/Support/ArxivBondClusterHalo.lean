@@ -1,5 +1,9 @@
-import Exploding.Support.ArxivBondConfinedSurgery
-import Exploding.Support.ArxivBondCanonicalClusterTail
+module
+
+public import Exploding.Support.ArxivBondConfinedSurgery
+public import Exploding.Support.ArxivBondCanonicalClusterTail
+
+@[expose] public section
 
 /-!
 # Bad-cluster halo of a reference set

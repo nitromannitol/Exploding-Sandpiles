@@ -8,8 +8,12 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Percolation.TriadicStopping
-import Mathlib.MeasureTheory.MeasurableSpace.Constructions
+module
+
+public import Exploding.Rigidity.Percolation.TriadicStopping
+public import Mathlib.MeasureTheory.MeasurableSpace.Constructions
+
+@[expose] public section
 
 /-!
 # Measurability of stopping partitions

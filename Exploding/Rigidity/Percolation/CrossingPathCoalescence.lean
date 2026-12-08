@@ -8,7 +8,11 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`measurableSet_setOf`).
 -/
-import Exploding.Rigidity.Percolation.LargePathCoalescence
+module
+
+public import Exploding.Rigidity.Percolation.LargePathCoalescence
+
+@[expose] public section
 
 /-!
 # Coalescence from a crossing component

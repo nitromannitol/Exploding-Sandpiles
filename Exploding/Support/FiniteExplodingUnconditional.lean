@@ -1,4 +1,8 @@
-import Exploding.Support.RenormalizationUnconditional
+module
+
+public import Exploding.Support.RenormalizationUnconditional
+
+@[expose] public section
 
 /-!
 # Finiteness of the last wave

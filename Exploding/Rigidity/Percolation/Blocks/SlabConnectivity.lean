@@ -8,8 +8,12 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 (`Set.mem_setOf_eq`); `Finset.prod_le_prod` with nonnegativity hypotheses becomes
 `Finset.prod_le_prod₀`.
 -/
-import Exploding.Rigidity.Percolation.Blocks.SlabTwoPoint
-import Exploding.Rigidity.Percolation.SlabFiniteEnergy
+module
+
+public import Exploding.Rigidity.Percolation.Blocks.SlabTwoPoint
+public import Exploding.Rigidity.Percolation.SlabFiniteEnergy
+
+@[expose] public section
 
 /-!
 # Uniform slab connectivity above criticality

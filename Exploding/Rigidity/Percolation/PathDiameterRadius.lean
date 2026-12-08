@@ -7,7 +7,11 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.Support.LatticeBond.*`); the namespace `LatticeProb.Percolation` of that model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.OverlapPathCoalescence
+module
+
+public import Exploding.Rigidity.Percolation.OverlapPathCoalescence
+
+@[expose] public section
 
 /-!
 # Path diameter and radius

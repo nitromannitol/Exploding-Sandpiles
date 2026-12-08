@@ -10,15 +10,19 @@ Copyright 2026 Anthropic, PBC; licensed under the Apache License, Version 2.0 (s
 `LatticeProb.Vendor.FormalMathPercolation.*`); deprecated lemma names are replaced by their current
 names (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.CerfLem51Proofs
-import LatticeProb.Percolation.FormalMath.Literature.ConnectivityProofs
-import LatticeProb.Percolation.FormalMath.Literature.ConstrainedClusters
-import LatticeProb.Percolation.FormalMath.Literature.FiniteEnergy
-import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.HalfSpaceBrickSeeds
-import LatticeProb.Percolation.FormalMath.Literature.InequalitiesProofs
-import LatticeProb.Percolation.FormalMath.Literature.PlanarDuality
-import LatticeProb.Percolation.FormalMath.Literature.SiteConnectionTools
-import LatticeProb.Percolation.FormalMath.Util.Linter
+module
+
+public import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.CerfLem51Proofs
+public import LatticeProb.Percolation.FormalMath.Literature.ConnectivityProofs
+public import LatticeProb.Percolation.FormalMath.Literature.ConstrainedClusters
+public import LatticeProb.Percolation.FormalMath.Literature.FiniteEnergy
+public import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.HalfSpaceBrickSeeds
+public import LatticeProb.Percolation.FormalMath.Literature.InequalitiesProofs
+public import LatticeProb.Percolation.FormalMath.Literature.PlanarDuality
+public import LatticeProb.Percolation.FormalMath.Literature.SiteConnectionTools
+public import LatticeProb.Percolation.FormalMath.Util.Linter
+
+@[expose] public section
 
 /-!
 # Seeds on the surface of a box: Lemma (7.9) of Grimmett–Marstrand (Grimmett 1999, §7.2)

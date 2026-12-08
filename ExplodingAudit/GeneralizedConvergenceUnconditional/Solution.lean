@@ -1,5 +1,9 @@
-import Exploding.Support.GeneralizedConvergenceUnconditional
-import ExplodingAudit.GeneralizedConvergenceUnconditional.SolutionBasic
+module
+
+public import Exploding.Support.GeneralizedConvergenceUnconditional
+public import ExplodingAudit.GeneralizedConvergenceUnconditional.SolutionBasic
+
+@[expose] public section
 
 /-!
 # GeneralizedConvergenceUnconditional: comparator solution

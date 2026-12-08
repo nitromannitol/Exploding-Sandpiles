@@ -8,8 +8,12 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`measurableSet_setOf`).
 -/
-import Exploding.Rigidity.Percolation.RestrictedReachability
-import Exploding.Rigidity.Percolation.TriadicGoodCubes
+module
+
+public import Exploding.Rigidity.Percolation.RestrictedReachability
+public import Exploding.Rigidity.Percolation.TriadicGoodCubes
+
+@[expose] public section
 
 /-!
 # Well-connected regions

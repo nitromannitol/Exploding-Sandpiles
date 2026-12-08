@@ -12,9 +12,13 @@ Copyright 2026 Anthropic, PBC; licensed under the Apache License, Version 2.0 (s
 names (`Set.mem_setOf_eq`); a step `simp only [bernoulliMeasure_def]` is added after
 `setBernoulli_apply'`, which now leaves the Bernoulli measure folded.
 -/
-import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.HalfSpaceSlab
-import LatticeProb.Percolation.FormalMath.Literature.SiteMonotonicity
-import LatticeProb.Percolation.FormalMath.Util.Linter
+module
+
+public import Exploding.Rigidity.Vendor.FormalMathPercolation.Literature.HalfSpaceSlab
+public import LatticeProb.Percolation.FormalMath.Literature.SiteMonotonicity
+public import LatticeProb.Percolation.FormalMath.Util.Linter
+
+@[expose] public section
 
 /-!
 # Fine tuning of the height and the vertical-edge step: (7.43)–(7.46) of Lemma (7.36)

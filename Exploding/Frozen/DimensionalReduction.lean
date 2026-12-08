@@ -5,7 +5,11 @@ pointwise.  The paper prescribes these values as `u_0^{(d-1)}(𝐲) = u_0^{(d)}(
 outer boundary of `Q_n^{(d-1)}`; the function `beta` supplies them pointwise.  The odometers and
 configurations are the literal definitions of `Exploding.Support.ReductionBoundary`.
 -/
-import Exploding.Support.ReductionBoundary
+module
+
+public import Exploding.Support.ReductionBoundary
+
+@[expose] public section
 
 open Exploding LatticeProb
 

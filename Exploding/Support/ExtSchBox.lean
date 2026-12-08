@@ -9,7 +9,11 @@ those of the box.  If a box is toppled inside a frozen set and the layer next to
 along the other directions of `J`, the box grown by that layer is toppled; this is
 `xsch_Sp_grow` read on boxes.
 -/
-import Exploding.Support.ExtSchProb
+module
+
+public import Exploding.Support.ExtSchProb
+
+@[expose] public section
 
 namespace Exploding
 

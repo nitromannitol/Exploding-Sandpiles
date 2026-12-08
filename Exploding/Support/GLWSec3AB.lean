@@ -9,7 +9,11 @@ path length) a tile of the cluster near `ν(x)` is lit at time `a + Pn^d + ∏ k
 `A |j - ν(x')| + B Z^d` more steps (`glws_cluster_lit`).  For `|x|` below the path length the first
 bound for `x'` suffices.
 -/
-import Exploding.Support.GLWSec3AA
+module
+
+public import Exploding.Support.GLWSec3AA
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 

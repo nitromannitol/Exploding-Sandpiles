@@ -1,5 +1,9 @@
-import Exploding.Support.ArxivBondConfinedDistance
-import Exploding.Support.ArxivBondCubeEnlargement
+module
+
+public import Exploding.Support.ArxivBondConfinedDistance
+public import Exploding.Support.ArxivBondCubeEnlargement
+
+@[expose] public section
 
 /-!
 # Chemical distance in an enlarged region

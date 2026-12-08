@@ -7,8 +7,12 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.Support.LatticeBond.*`); the namespace `LatticeProb.Percolation` of that model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.SlabCube
-import Mathlib.MeasureTheory.Function.ConditionalExpectation.Indicator
+module
+
+public import Exploding.Rigidity.Percolation.SlabCube
+public import Mathlib.MeasureTheory.Function.ConditionalExpectation.Indicator
+
+@[expose] public section
 
 /-!
 # Conditional decay for slab exploration

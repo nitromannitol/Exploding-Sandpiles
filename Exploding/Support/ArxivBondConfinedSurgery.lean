@@ -1,4 +1,8 @@
-import Exploding.Support.ArxivBondGoodInterfaceWalk
+module
+
+public import Exploding.Support.ArxivBondGoodInterfaceWalk
+
+@[expose] public section
 
 /-!
 # Confined paths by interface surgery

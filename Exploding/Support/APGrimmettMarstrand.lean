@@ -11,8 +11,12 @@ statement is `LatticeBond.UniformCubeSlabConnectivity d p` with the integer cube
 its corner and size (`latticeBond_uniformCubeSlabConnectivity`), which is the hypothesis of
 `antalPisztoraChemicalDistance_of_slabConnectivity`.
 -/
-import Exploding.Rigidity.Percolation.Blocks.SlabConnectivity
-import Exploding.Support.APPisztoraFromSlab
+module
+
+public import Exploding.Rigidity.Percolation.Blocks.SlabConnectivity
+public import Exploding.Support.APPisztoraFromSlab
+
+@[expose] public section
 
 namespace Exploding
 

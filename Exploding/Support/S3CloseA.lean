@@ -4,7 +4,11 @@ the field of strongly box-crossing tiles is `(K + 1)`-dependent with `K` the ran
 uniformly in the side lengths of the tiles.  The uniformity is what lets the side lengths be chosen
 after the range of dependence in the Liggett-Schonmann-Stacey domination.
 -/
-import Exploding.Support.GLWSec3W
+module
+
+public import Exploding.Support.GLWSec3W
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter ProbabilityTheory
 open scoped Classical

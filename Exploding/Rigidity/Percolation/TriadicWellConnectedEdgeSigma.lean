@@ -8,7 +8,11 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.compl_setOf`, `Set.mem_setOf_eq`); three `letI` become `let`.
 -/
-import Exploding.Rigidity.Percolation.TriadicWellConnectedSigma
+module
+
+public import Exploding.Rigidity.Percolation.TriadicWellConnectedSigma
+
+@[expose] public section
 
 /-!
 # Local edge measurability of good cubes

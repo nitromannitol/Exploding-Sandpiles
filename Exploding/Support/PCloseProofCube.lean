@@ -5,12 +5,16 @@ fired within `k^d` further steps, and the same holds for a good cube adjacent
 to a fired cube.  The wave is an arbitrary `N`-wave with `N ≥ 1`, and the time
 needed is tracked.
 -/
-import Exploding.Support.Vocab
-import Exploding.Support.Wave
-import Exploding.Support.SubGeom
-import Exploding.Support.SubStep
-import Exploding.Support.SubCross
-import Exploding.Support.PCloseProofPath
+module
+
+public import Exploding.Support.Vocab
+public import Exploding.Support.Wave
+public import Exploding.Support.SubGeom
+public import Exploding.Support.SubStep
+public import Exploding.Support.SubCross
+public import Exploding.Support.PCloseProofPath
+
+@[expose] public section
 
 namespace Exploding
 

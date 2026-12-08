@@ -6,8 +6,12 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.BondSymmetry
-import Exploding.Rigidity.Percolation.BondContactHarris
+module
+
+public import Exploding.Rigidity.Percolation.BondSymmetry
+public import Exploding.Rigidity.Percolation.BondContactHarris
+
+@[expose] public section
 
 /-!
 # Symmetries of reached boundary contacts

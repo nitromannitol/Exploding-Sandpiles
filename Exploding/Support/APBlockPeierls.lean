@@ -9,12 +9,16 @@ blocks around a short reference set, as soon as every block is bad with probabil
 threshold depending only on `d` and `r`.  This is the argument of
 `Exploding.Support.ArxivBondClusterHaloTail` for block events.
 -/
-import Exploding.Support.APCoarseGeometry
-import Exploding.Support.APPredicateHalo
-import Exploding.Support.ArxivBondReferencePath
-import Exploding.Support.ExtAPProof4
-import Exploding.Support.ExtMHCount
-import Exploding.Support.RNProofGraph
+module
+
+public import Exploding.Support.APCoarseGeometry
+public import Exploding.Support.APPredicateHalo
+public import Exploding.Support.ArxivBondReferencePath
+public import Exploding.Support.ExtAPProof4
+public import Exploding.Support.ExtMHCount
+public import Exploding.Support.RNProofGraph
+
+@[expose] public section
 
 open LatticeProb MeasureTheory ProbabilityTheory
 open scoped ENNReal

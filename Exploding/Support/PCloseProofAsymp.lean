@@ -4,7 +4,11 @@ from `log (2 n)` is at most a constant times a power of `log n`, so any fixed po
 `Z` is at most a slightly larger power of `log n`, and a power of `log n` is eventually
 smaller than `n`.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 namespace Exploding
 

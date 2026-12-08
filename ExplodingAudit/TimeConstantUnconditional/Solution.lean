@@ -1,5 +1,9 @@
-import Exploding.Support.TimeConstantUnconditional
-import ExplodingAudit.TimeConstantUnconditional.SolutionBasic
+module
+
+public import Exploding.Support.TimeConstantUnconditional
+public import ExplodingAudit.TimeConstantUnconditional.SolutionBasic
+
+@[expose] public section
 
 /-!
 # TimeConstantUnconditional: comparator solution

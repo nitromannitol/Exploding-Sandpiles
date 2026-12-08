@@ -7,8 +7,12 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names (`if_neg`,
 `if_pos`).
 -/
-import Exploding.Rigidity.Percolation.SlabRadiusPolynomial
-import Exploding.Rigidity.Percolation.TriadicCoalescenceRadius
+module
+
+public import Exploding.Rigidity.Percolation.SlabRadiusPolynomial
+public import Exploding.Rigidity.Percolation.TriadicCoalescenceRadius
+
+@[expose] public section
 
 /-!
 # Slab bounds at compatible cube scales

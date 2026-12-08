@@ -7,7 +7,11 @@ Changes: the module paths of the imports (the Lattice-Probability bond model
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Support.LatticeBond.TranslationLaw
+module
+
+public import Exploding.Support.LatticeBond.TranslationLaw
+
+@[expose] public section
 
 /-!
 # Lattice symmetries of Bernoulli bonds

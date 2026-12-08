@@ -5,7 +5,11 @@ frozen form `∃ p ∈ ∂°B, p ∈ cent d n` is too strong.  The correct state
 together with the elementary bound that the boundary lies in `cent d (n + R)` when the hole
 lies within sup-norm `R` of a point of `cent d n`.
 -/
-import Exploding.Support.ExtMHProof15
+module
+
+public import Exploding.Support.ExtMHProof15
+
+@[expose] public section
 
 namespace Exploding
 

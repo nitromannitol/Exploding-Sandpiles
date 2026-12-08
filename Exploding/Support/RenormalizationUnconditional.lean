@@ -1,6 +1,10 @@
-import Exploding.MainTheorems
-import Exploding.Support.ArxivBondHighDensityProved
-import Exploding.Support.RNProofChemHighDensity
+module
+
+public import Exploding.MainTheorems
+public import Exploding.Support.ArxivBondHighDensityProved
+public import Exploding.Support.RNProofChemHighDensity
+
+@[expose] public section
 
 /-!
 # Renormalization properties of good cubes

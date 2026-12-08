@@ -3,7 +3,11 @@ The arithmetic comparison behind the isoperimetric size of the hole boundary: `N
 is bounded by `(log n)^{5(d-1)/(2d)}/d` for large `n`, since the logarithm outweighs the
 double logarithm.
 -/
-import Exploding.Support.ExtMHProof14
+module
+
+public import Exploding.Support.ExtMHProof14
+
+@[expose] public section
 
 namespace Exploding
 

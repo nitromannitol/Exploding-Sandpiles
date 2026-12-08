@@ -7,8 +7,12 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`).
 -/
-import Exploding.Rigidity.Percolation.BoundaryContactDecay
-import Exploding.Rigidity.Percolation.BondSeedExploration
+module
+
+public import Exploding.Rigidity.Percolation.BoundaryContactDecay
+public import Exploding.Rigidity.Percolation.BondSeedExploration
+
+@[expose] public section
 
 /-!
 # Reached contacts on expanding cube boundaries

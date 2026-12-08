@@ -8,8 +8,12 @@ event of that cluster and of Hypothesis 3), and their assembly into `glws_Origin
 The finiteness of the last wave at every site is proved here from the cluster
 (`glws_finite_exploding`), so the deterministic claim carries only the quantitative bounds.
 -/
-import Exploding.Support.GLWSec3H
-import Exploding.Support.GLWSec3I
+module
+
+public import Exploding.Support.GLWSec3H
+public import Exploding.Support.GLWSec3I
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 

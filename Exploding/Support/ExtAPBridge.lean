@@ -10,9 +10,13 @@ density, `q ^ (xap_cubeBonds z).card`.  The Liggett–Schonmann–Stacey transfe
 `xbc_ae_eventually_crosses`, shows that at high density almost surely every large box
 has an open bond crossing.
 -/
-import Exploding.Support.ExtAPProof15
-import Exploding.Support.ExtBCBernoulli3
-import Exploding.Support.RNProofGraph
+module
+
+public import Exploding.Support.ExtAPProof15
+public import Exploding.Support.ExtBCBernoulli3
+public import Exploding.Support.RNProofGraph
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory ProbabilityTheory Filter
 open scoped Classical Topology ENNReal

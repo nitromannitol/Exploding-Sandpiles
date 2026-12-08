@@ -8,8 +8,12 @@ are replaced by `Set.ofPred_exists`, `Set.ofPred_and` and `Set.mem_ofPred_eq`; t
 `LatticeProb.Prob.Percolation.LatticeBondProbability` is its copy
 `Exploding.Support.LatticeBond.Probability`.
 -/
-import Exploding.Support.LatticeBond.Probability
-import LatticeProb.Walk.GreenAndPotential.Shells
+module
+
+public import Exploding.Support.LatticeBond.Probability
+public import LatticeProb.Walk.GreenAndPotential.Shells
+
+@[expose] public section
 
 /-!
 # Measurability of the actual infinite open component

@@ -22,7 +22,11 @@ the corrected source.  The bridge at the end shows that the two odometers agree 
 every face site when `beta = fun _ => false`, so the finite normal-face choice is harmless for
 that consumer.
 -/
-import Exploding.Support.Reduction
+module
+
+public import Exploding.Support.Reduction
+
+@[expose] public section
 
 namespace Exploding
 

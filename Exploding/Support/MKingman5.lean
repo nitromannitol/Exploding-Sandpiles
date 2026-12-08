@@ -6,8 +6,12 @@ function `-c n` and bounded above by a constant `M`.  The shifted process
 `g n = h n + c n` is nonnegative, bounded above by `c n + M`, and `g 1` is bounded
 hence integrable, so `mk_kingman_linear_uniform` applies.
 -/
-import Exploding.Support.MKingman4
-import Mathlib.Dynamics.Ergodic.Function
+module
+
+public import Exploding.Support.MKingman4
+public import Mathlib.Dynamics.Ergodic.Function
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter ProbabilityTheory
 

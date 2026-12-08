@@ -5,7 +5,11 @@ licensed under the Apache License 2.0.
 Changes: the namespace `LatticeProb.Percolation` is renamed `Exploding.LatticeBond`, which
 opens `LatticeProb`.
 -/
-import LatticeProb.Graph.Zd
+module
+
+public import LatticeProb.Graph.Zd
+
+@[expose] public section
 
 /-!
 # Bonds of the integer lattice

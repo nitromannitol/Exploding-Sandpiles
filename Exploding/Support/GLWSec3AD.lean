@@ -5,7 +5,11 @@ percolation of a prescribed density carries an infinite connected set of good si
 and linear chemical distance.  This is the body of `rn_core` after the domination, which there is
 obtained for independent bits.
 -/
-import Exploding.Support.RNProofCore
+module
+
+public import Exploding.Support.RNProofCore
+
+@[expose] public section
 
 open MeasureTheory ProbabilityTheory Exploding LatticeProb Filter
 

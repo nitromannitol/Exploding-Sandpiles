@@ -6,8 +6,12 @@ Changes: the module paths of the imports (`Rigidity.*` becomes `Exploding.Rigidi
 namespace `LatticeProb.Percolation` of the Lattice-Probability bond model becomes
 `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Percolation.TriadicStretchedTail
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
+module
+
+public import Exploding.Rigidity.Percolation.TriadicStretchedTail
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+
+@[expose] public section
 
 /-!
 # Stopping bounds from stretched-exponential side-length estimates

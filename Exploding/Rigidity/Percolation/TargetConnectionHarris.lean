@@ -8,9 +8,13 @@ Lattice-Probability bond model `LatticeProb.Prob.Percolation.LatticeBond*` becom
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`, `measurableSet_setOf`).
 -/
-import Exploding.Rigidity.Percolation.WellConnectedRegions
-import LatticeProb.Prob.HarrisInequality.HarrisCube
-import Exploding.Support.LatticeBond.Probability
+module
+
+public import Exploding.Rigidity.Percolation.WellConnectedRegions
+public import LatticeProb.Prob.HarrisInequality.HarrisCube
+public import Exploding.Support.LatticeBond.Probability
+
+@[expose] public section
 
 /-!
 # Positive association of connections

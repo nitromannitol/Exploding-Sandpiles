@@ -10,13 +10,17 @@ Copyright 2026 Anthropic, PBC; licensed under the Apache License, Version 2.0 (s
 (the modules that Lattice-Probability also copies are imported from its copies
 `LatticeProb.Vendor.FormalMathPercolation.*`).
 -/
-import Mathlib.Algebra.Order.Chebyshev
-import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
-import Mathlib.MeasureTheory.Integral.Bochner.Basic
-import LatticeProb.Percolation.FormalMath.Literature.CerfTwoArms
-import LatticeProb.Percolation.FormalMath.Literature.SiteMonotonicity
-import LatticeProb.Percolation.FormalMath.Util.Linter
+module
+
+public import Mathlib.Algebra.Order.Chebyshev
+public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
+public import Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
+public import Mathlib.MeasureTheory.Integral.Bochner.Basic
+public import LatticeProb.Percolation.FormalMath.Literature.CerfTwoArms
+public import LatticeProb.Percolation.FormalMath.Literature.SiteMonotonicity
+public import LatticeProb.Percolation.FormalMath.Util.Linter
+
+@[expose] public section
 
 /-!
 # Cerf 2015, Lemma 5.1 (the central inequality): proof from Proposition 4.1

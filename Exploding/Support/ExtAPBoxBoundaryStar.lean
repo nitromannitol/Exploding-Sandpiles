@@ -5,10 +5,14 @@ meets the negative face only in whole blocks, so its negative side can be discon
 super-source restores connectedness, and the mod-two coboundary argument then shows that the
 cut is `*`-connected, which yields the box-crossing star duality in dimension at least two.
 -/
-import Exploding.Support.ExtAPBoxPoincare
-import Exploding.Support.ExtAPMinCut
-import Exploding.Support.ExtAPMinCutDuality
-import Exploding.Support.ExtMHProof5
+module
+
+public import Exploding.Support.ExtAPBoxPoincare
+public import Exploding.Support.ExtAPMinCut
+public import Exploding.Support.ExtAPMinCutDuality
+public import Exploding.Support.ExtMHProof5
+
+@[expose] public section
 
 namespace Exploding
 

@@ -1,6 +1,10 @@
-import Exploding.Support.ArxivBondClusterHaloTail
-import Exploding.Support.ArxivBondReachWalk
-import Exploding.Support.ArxivBondEnlargementDistance
+module
+
+public import Exploding.Support.ArxivBondClusterHaloTail
+public import Exploding.Support.ArxivBondReachWalk
+public import Exploding.Support.ArxivBondEnlargementDistance
+
+@[expose] public section
 
 /-!
 # Chemical distance controlled by the bad-cluster halo

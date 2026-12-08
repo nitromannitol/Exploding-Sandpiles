@@ -1,4 +1,8 @@
-import Exploding.Support.LastWaveConvergenceUnconditional
+module
+
+public import Exploding.Support.LastWaveConvergenceUnconditional
+
+@[expose] public section
 
 /-!
 # Convergence of the time constant

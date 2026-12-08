@@ -4,7 +4,11 @@ estimate on `*`-connected closed sets, and its Borel-Cantelli consequence.  The 
 input that a large hole produces such a closed set (the boundary `xmh_BoundaryStar` plus an
 isoperimetric lower bound on its size) is isolated as a hypothesis of the final step.
 -/
-import Exploding.Support.ExtMHProof2
+module
+
+public import Exploding.Support.ExtMHProof2
+
+@[expose] public section
 
 namespace Exploding
 

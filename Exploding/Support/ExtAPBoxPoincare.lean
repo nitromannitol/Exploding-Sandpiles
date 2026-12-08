@@ -4,8 +4,12 @@ functions that is closed on every unit square lying in the box is the coboundary
 site function on the box.  This is the finite-box analogue of `xmh3_poincare`, proved
 by splitting off the first coordinate and integrating along the interval `[-n, n]`.
 -/
-import Exploding.Support.ExtMHProof4
-import Exploding.Support.Percolation
+module
+
+public import Exploding.Support.ExtMHProof4
+public import Exploding.Support.Percolation
+
+@[expose] public section
 
 namespace Exploding
 

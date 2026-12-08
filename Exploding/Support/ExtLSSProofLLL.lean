@@ -10,7 +10,11 @@ is `false` is at most `ε` times the weight total, provided
 product set, splitting every induction step into the neighbours and the
 non-neighbours of the tested coordinate.
 -/
-import Exploding.Support.ExtLSSLLL
+module
+
+public import Exploding.Support.ExtLSSLLL
+
+@[expose] public section
 
 open MeasureTheory ProbabilityTheory
 

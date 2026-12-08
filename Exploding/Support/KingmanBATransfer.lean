@@ -9,7 +9,11 @@ gives from a good time), and is Lipschitz upward up to a sublinear error,
 `u n' ≤ u n + C (n' - n) + ε n` for `n ≤ n' ≤ 2 n` and `n` large.  Then `u n / n` converges to
 the same limit.
 -/
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 open Filter Topology
 

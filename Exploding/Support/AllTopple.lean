@@ -1,7 +1,11 @@
-import Exploding.Support.ASProof2
-import Exploding.Support.LSProofAux
-import Exploding.Support.TimeConstantUnconditional
-import LatticeProb.Sandpile.RadiusConsequences
+module
+
+public import Exploding.Support.ASProof2
+public import Exploding.Support.LSProofAux
+public import Exploding.Support.TimeConstantUnconditional
+public import LatticeProb.Sandpile.RadiusConsequences
+
+@[expose] public section
 
 /-!
 # Infinite toppling after every site has toppled

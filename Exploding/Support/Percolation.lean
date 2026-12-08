@@ -6,7 +6,11 @@ percolation and its critical probability, increasing events, finite-range
 dependence of a field of bits on `ℤ^d`, and fields of bits indexed by the
 vertices of a graph with a given dependence graph.
 -/
-import Exploding.Support.Vocab
+module
+
+public import Exploding.Support.Vocab
+
+@[expose] public section
 
 namespace Exploding
 

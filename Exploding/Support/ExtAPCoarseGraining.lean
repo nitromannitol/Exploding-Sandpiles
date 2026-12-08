@@ -21,7 +21,11 @@ input is exactly `∀ d, 2 ≤ d → BC d → AP d`.  Hence
   the same equivalence holds with either hypothesis.  Proving the coarse-graining is
   therefore proving the Antal--Pisztora statement; it isolates no smaller statement.
 -/
-import Exploding.Support.ExtAPBoxCrossingSupercritical
+module
+
+public import Exploding.Support.ExtAPBoxCrossingSupercritical
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter
 

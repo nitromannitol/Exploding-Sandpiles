@@ -8,8 +8,12 @@ Its set of open edges `openEdges ω` has open graph `openBondGraph ω`, and the 
 the product measure `setBer(E(ℤ^d), q)` on sets of edges.  Results proved for the vendored model
 (Kesten's theorem, the Bollobás–Riordan crossing estimate) therefore transfer.
 -/
-import Exploding.Support.Percolation
-import LatticeProb.Percolation.FormalMath
+module
+
+public import Exploding.Support.Percolation
+public import LatticeProb.Percolation.FormalMath
+
+@[expose] public section
 
 open LatticeProb MeasureTheory ProbabilityTheory
 open scoped ENNReal

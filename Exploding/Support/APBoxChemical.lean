@@ -10,9 +10,13 @@ scale, so the renormalization step gives the chemical-distance bound in dimensio
 the full statement follows from the box estimate in dimensions at least three
 (`antalPisztoraChemicalDistance_of_boxEstimate`).
 -/
-import Exploding.Support.APBoxScheme
-import Exploding.Support.APPlanarChemical
-import Exploding.Support.ExtAPProof14
+module
+
+public import Exploding.Support.APBoxScheme
+public import Exploding.Support.APPlanarChemical
+public import Exploding.Support.ExtAPProof14
+
+@[expose] public section
 
 open LatticeProb Relation MeasureTheory Filter Topology
 open scoped ENNReal

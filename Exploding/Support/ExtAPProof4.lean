@@ -6,9 +6,13 @@ for a `3`-spaced packing of sites the bad-cube events are independent and the
 probability that all cubes of the packing are bad is `(1 - q^N)^{|packing|}`,
 with `N` the number of bonds in a cube.
 -/
-import Exploding.Support.ExtAPProof3
-import LatticeProb.Prob.MomentInequalities.Blocks
-import Mathlib.Probability.Independence.InfinitePi
+module
+
+public import Exploding.Support.ExtAPProof3
+public import LatticeProb.Prob.MomentInequalities.Blocks
+public import Mathlib.Probability.Independence.InfinitePi
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory ProbabilityTheory
 

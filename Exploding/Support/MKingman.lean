@@ -3,9 +3,13 @@ Kingman's subadditive ergodic theorem for a nonnegative cocycle with a uniform l
 upper bound `g n ≤ C n + K`.  The bound supplies the integrability of `g 1` that
 `LatticeProb.ae_tendsto_div` needs; ergodicity makes the limit constant.
 -/
-import Exploding.Support.GLWProof2
-import LatticeProb.Prob.ErgodicTheorems.Kingman
-import Mathlib.Dynamics.Ergodic.Function
+module
+
+public import Exploding.Support.GLWProof2
+public import LatticeProb.Prob.ErgodicTheorems.Kingman
+public import Mathlib.Dynamics.Ergodic.Function
+
+@[expose] public section
 
 open Exploding LatticeProb MeasureTheory Filter ProbabilityTheory
 

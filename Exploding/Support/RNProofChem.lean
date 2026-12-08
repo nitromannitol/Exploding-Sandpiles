@@ -4,8 +4,12 @@ Pisztora, translation invariance of Bernoulli bond percolation, a union bound ov
 and the first Borel-Cantelli lemma, almost surely all far pairs in a common open cluster are joined
 by an open path of length at most a fixed multiple of their distance.
 -/
-import Exploding.Support.RNProofGraph
-import Exploding.External.AntalPisztora
+module
+
+public import Exploding.Support.RNProofGraph
+public import Exploding.External.AntalPisztora
+
+@[expose] public section
 
 
 open MeasureTheory ProbabilityTheory Exploding LatticeProb Filter Topology

@@ -7,8 +7,12 @@ formal-math modules `Rigidity.Vendor.FormalMathPercolation.*` become their copie
 `LatticeProb.Vendor.FormalMathPercolation.*` in Lattice-Probability); the namespace
 `LatticeProb.Percolation` of the Lattice-Probability bond model becomes `Exploding.LatticeBond`.
 -/
-import Exploding.Rigidity.Proofs.Percolation.ClusterComparison
-import LatticeProb.Percolation.FormalMath.Literature.ConnectivityProofs
+module
+
+public import Exploding.Rigidity.Proofs.Percolation.ClusterComparison
+public import LatticeProb.Percolation.FormalMath.Literature.ConnectivityProofs
+
+@[expose] public section
 
 /-!
 # Existence and uniqueness of the infinite cluster

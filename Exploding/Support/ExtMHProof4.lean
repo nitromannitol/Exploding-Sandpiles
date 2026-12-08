@@ -4,8 +4,12 @@ The general-dimension Poincaré lemma modulo two, needed to extend the planar
 coboundary of a site function.  The proof splits off the first coordinate and
 integrates along it, using the codimension-one slice as the inductive datum.
 -/
-import Exploding.Support.ECProofPoincare
-import Exploding.Support.Percolation
+module
+
+public import Exploding.Support.ECProofPoincare
+public import Exploding.Support.Percolation
+
+@[expose] public section
 
 namespace Exploding
 

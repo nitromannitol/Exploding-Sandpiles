@@ -9,7 +9,11 @@ finite set closed under bad star-steps.  These are the statements of
 `Exploding.Support.ArxivBondClusterBoundary` with the good-cube predicate replaced by `G`; the
 proofs are the same.
 -/
-import Exploding.Support.ArxivBondClusterBoundary
+module
+
+public import Exploding.Support.ArxivBondClusterBoundary
+
+@[expose] public section
 
 open LatticeProb Relation
 

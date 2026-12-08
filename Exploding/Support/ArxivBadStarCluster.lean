@@ -1,5 +1,9 @@
-import Exploding.Support.ExtMHBase
-import Exploding.Support.ExtAPDefs
+module
+
+public import Exploding.Support.ExtMHBase
+public import Exploding.Support.ExtAPDefs
+
+@[expose] public section
 
 /-!
 # Bad star-clusters

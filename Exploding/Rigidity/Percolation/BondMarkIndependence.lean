@@ -7,7 +7,11 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`); one `letI` becomes `let`.
 -/
-import Exploding.Rigidity.Percolation.BondMarkThreshold
+module
+
+public import Exploding.Rigidity.Percolation.BondMarkThreshold
+
+@[expose] public section
 
 /-!
 # Independent families of uniform bond marks

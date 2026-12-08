@@ -1,4 +1,8 @@
-import Exploding.Support.GeneralizedInputsUnconditional
+module
+
+public import Exploding.Support.GeneralizedInputsUnconditional
+
+@[expose] public section
 
 /-!
 # Generalized last-wave convergence

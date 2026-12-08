@@ -6,7 +6,11 @@ distance, if the last wave reaches `x` at time `a`, it reaches every site `x'` o
 `x` fires polylogarithmically later (`pclose_first_cube`), and from it the cluster carries the
 wave to `x'` at a cost linear in the distance (`lwcl_light_site`).
 -/
-import Exploding.Support.LWCLipB
+module
+
+public import Exploding.Support.LWCLipB
+
+@[expose] public section
 
 namespace Exploding
 

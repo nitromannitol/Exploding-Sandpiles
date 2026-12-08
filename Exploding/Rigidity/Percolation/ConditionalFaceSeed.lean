@@ -7,7 +7,11 @@ namespace `LatticeProb.Percolation` of the Lattice-Probability bond model become
 `Exploding.LatticeBond`; deprecated lemma names are replaced by their current names
 (`Set.mem_setOf_eq`); one `haveI` becomes `have`.
 -/
-import Exploding.Rigidity.Percolation.MarkedFaceCandidates
+module
+
+public import Exploding.Rigidity.Percolation.MarkedFaceCandidates
+
+@[expose] public section
 
 /-!
 # Conditional seed connections across an explored boundary

@@ -7,7 +7,11 @@ is spanned: a site off the boundary has all `d` of its negative neighbours at a
 strictly smaller coordinate sum, so the toppling fills the cube by induction on
 that sum.
 -/
-import Exploding.Support.ExtSchProof
+module
+
+public import Exploding.Support.ExtSchProof
+
+@[expose] public section
 
 namespace Exploding
 

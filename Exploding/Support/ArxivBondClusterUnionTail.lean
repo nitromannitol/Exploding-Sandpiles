@@ -1,5 +1,9 @@
-import Exploding.Support.ArxivBondAnimalThreshold
-import Exploding.Support.ArxivStarConnectedUnion
+module
+
+public import Exploding.Support.ArxivBondAnimalThreshold
+public import Exploding.Support.ArxivStarConnectedUnion
+
+@[expose] public section
 
 /-!
 # A geometric tail for unions of bad cube clusters

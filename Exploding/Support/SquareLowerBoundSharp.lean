@@ -1,9 +1,13 @@
-import Exploding.Support.SquareRadiusGreen
-import Exploding.Support.SquareWaveComparison
-import Exploding.Support.Vocab
-import LatticeProb.Analysis.SandpileScale
-import LatticeProb.Sandpile.FeyDenBoerRedigCubicalCluster
-import LatticeProb.Sandpile.FeyLevinePeresRadius
+module
+
+public import Exploding.Support.SquareRadiusGreen
+public import Exploding.Support.SquareWaveComparison
+public import Exploding.Support.Vocab
+public import LatticeProb.Analysis.SandpileScale
+public import LatticeProb.Sandpile.FeyDenBoerRedigCubicalCluster
+public import LatticeProb.Sandpile.FeyLevinePeresRadius
+
+@[expose] public section
 
 /-!
 # Sharp square lower bound

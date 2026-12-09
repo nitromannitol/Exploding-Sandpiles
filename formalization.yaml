@@ -41,6 +41,7 @@ sources:
   url: https://arxiv.org/abs/2102.04422v2
   type: arXiv source
   location: paper/exploding-arxiv.tex
+  license: "Apache-2.0"
   relationship: other
   note: "Relationship: unmodified source of the corrected edition."
 - title: A shape theorem for exploding sandpiles, corrected edition
@@ -48,6 +49,7 @@ sources:
   - Ahmed Bou-Rabee
   type: corrected source
   location: paper/corrected-arxiv/exploding-corrected-arxiv.tex
+  license: "Apache-2.0"
   relationship: formalizes
   note: "Relationship: formalized. The statements follow this text. Its section \"Corrections to the published version\" lists every change from arXiv v2."
 

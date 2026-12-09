@@ -38,7 +38,7 @@ theorem nearestNeighborGraph_adj_add_iff (x y z : Vertex d) :
   rw [lattice_adj_iff_l1Dist, lattice_adj_iff_l1Dist, latticeL1Dist_add_right]
 
 /-- Literal endpoint addition on unordered bonds, retaining the distance-one witness. -/
-private def translateBond (z : Vertex d) (e : Bond d) : Bond d :=
+def translateBond (z : Vertex d) (e : Bond d) : Bond d :=
   ⟨e.val.map (fun x => x + z), by
     obtain ⟨x, y, hxy, hdist⟩ := e.property
     refine ⟨x + z, y + z, ?_, ?_⟩
@@ -46,14 +46,14 @@ private def translateBond (z : Vertex d) (e : Bond d) : Bond d :=
     · exact (latticeL1Dist_add_right x y z).trans hdist⟩
 
 /-- Endpoint addition composes by addition of the displacement vectors. -/
-private theorem translateBond_add (z w : Vertex d) (e : Bond d) :
+theorem translateBond_add (z w : Vertex d) (e : Bond d) :
     translateBond z (translateBond w e) = translateBond (w + z) e := by
   apply Subtype.ext
   obtain ⟨x, y, hxy, _⟩ := e.property
   simp only [translateBond, hxy, Sym2.map_mk, add_assoc]
 
 /-- Zero endpoint displacement fixes each genuine bond. -/
-private theorem translateBond_zero (e : Bond d) : translateBond 0 e = e := by
+theorem translateBond_zero (e : Bond d) : translateBond 0 e = e := by
   apply Subtype.ext
   obtain ⟨x, y, hxy, _⟩ := e.property
   simp only [translateBond, hxy, Sym2.map_mk, add_zero]
